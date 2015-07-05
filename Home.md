@@ -1,0 +1,40 @@
+CHROME USERS: you will need to re-enable NPAPI support so you can load Unity web players. Follow the steps here: https://support.google.com/chrome/answer/6213033?hl=en
+
+TO TURN IN JOURNALS:
+- click "New Page" green button, create a personal wiki page just for you to put ALL your journals there
+- click "Edit Page" on your page, then put in a "week #" header, e.g. "week 2" and then write 150+ brilliant words that address the prompt
+- see "Robert's journals (example)" as an example
+
+TO TURN IN UNITY HOMEWORK:
+- click the white-ish "Edit" button in the upper-right of this Home Page
+- scroll down, add your name and links in the right place
+- make sure your web player links to the HTML at a publicly-accessible location!!
+- if you have problems with your web player URL, try deleting the S on HTTPS... also make sure you're connected to the internet
+     
+for example:
+- Robert Yang
+- web player: https://dl.dropboxusercontent.com/u/19887116/vaquero02/build2.html
+
+***
+HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
+***
+
+### WEEK 1 TUESDAY (7/7)
+### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
+* a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
+* accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html)
+* a Unity terrain with 3+ different texture types (http://docs.unity3d.com/Manual/script-Terrain.html) and 1+ grass and 1+ trees
+* add a skybox and fog (http://docs.unity3d.com/Manual/class-RenderSettings.html / http://unity3d.com/learn/tutorials/modules/beginner/graphics/using-skyboxes)
+* use the default STATIC NON-INTERACTIVE CAMERA!... **DO NOT use any Unity sample character or vehicle controllers or I will give you an F for this assignment**
+* post a link to a working Unity web player, hosted on a web server, use Itch.io if you don't have a server
+* if you need extra help, first watch Beginner video lessons 1-7 and 10 here: http://unity3d.com/learn/tutorials/modules/beginner/editor
+
+### JOURNAL PROMPT:
+* First, read Liz England's "The Door Problem" -- http://www.lizengland.com/blog/2014/04/the-door-problem/ -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
+* Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
+
+### ADD YOUR HOMEWORK BELOW THIS LINE:
+
+- example name: Robert
+- example link to webplayer: www.itch.io/blahblahblah
+   
