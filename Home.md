@@ -28,9 +28,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 * post a link to a working Unity web player, hosted on a web server, use Itch.io if you don't have a server
 * if you need extra help, first watch Beginner video lessons 1-7 and 10 here: http://unity3d.com/learn/tutorials/modules/beginner/editor
 
-### JOURNAL PROMPT:
-* First, read Liz England's "The Door Problem" -- http://www.lizengland.com/blog/2014/04/the-door-problem/ -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
-* Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-1A;-The-Door-Problem
 
 ### ADD YOUR HOMEWORK BELOW THIS LINE:
 
