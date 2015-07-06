@@ -1,9 +1,8 @@
 CHROME USERS: you will need to re-enable NPAPI support so you can load Unity web players. Follow the steps here: https://support.google.com/chrome/answer/6213033?hl=en
 
 TO TURN IN JOURNALS:
-- click "New Page" green button, create a personal wiki page just for you to put ALL your journals there
-- click "Edit Page" on your page, then put in a "week #" header, e.g. "week 2" and then write 150+ brilliant words that address the prompt
-- see "Robert's journals (example)" as an example
+- click the Journal page for the correct journal of that week, and then click "Edit"
+- add your response at the bottom, sign it with your name
 
 TO TURN IN UNITY HOMEWORK:
 - click the white-ish "Edit" button in the upper-right of this Home Page
