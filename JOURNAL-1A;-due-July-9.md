@@ -8,3 +8,7 @@ PROMPT:
 ***
 ADD RESPONSES BELOW HERE, DON'T FORGET TO SIGN YOUR NAME
 ***
+
+(example) Robert's journal: this is a great reading and Robert is such a great teacher for assigning this!!! (+100 more words)
+
+***
