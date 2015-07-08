@@ -14,3 +14,13 @@ ADD RESPONSES BELOW HERE, DON'T FORGET TO SIGN YOUR NAME
 ***
 
 Ansh's journal: 100 words blah blah blah good response gto reading
+
+***
+
+The roles on here are all accurate. I prefer design-centered roles, such as combat and level design. A monetization designer is the least appealing, since they decide on where to begin monetizing player behavior. 
+
+Game development about creating, marketing, and shipping/publishing a game. A single game developer needs some mastery over a broad variety of skills, while a large studio can have people who specialize. It’s hard for a single developer since any flaws could overshadow their skills, while the advantage is lower cost and fewer disagreements over executing a concept.
+
+Game design focuses on creating and fine-tuning a game system, and is a part of game development, while game development covers all other areas of focus (audio, marketing, finance). Game design centers around a particular gameplay experience and answering potential scenarios from a player perspective to create a meaningful sense of engagement.
+
+-Sarah
