@@ -24,3 +24,10 @@ Game development about creating, marketing, and shipping/publishing a game. A si
 Game design focuses on creating and fine-tuning a game system, and is a part of game development, while game development covers all other areas of focus (audio, marketing, finance). Game design centers around a particular gameplay experience and answering potential scenarios from a player perspective to create a meaningful sense of engagement.
 
 -Sarah
+
+--
+Harry's Journal:
+
+None of the roles were particularly surprising to me. As a writer, I was curious about the “Writer” developer role, as writing for video games is concept shrouded in mystery. Reading through the list, “hard skill” based roles, such as Gameplay Programmer, Animation and Environment Artist seemed difficult. Creative Director, Designer, Writer and UI Designer were roles I was drawn to.
+
+Game development is about implementing the design of the game. It involves creating the player space and populating it with working, adjustable assets. This could range from a game world (3D models, art, etc.), player mechanics (movement, aiming, etc.), dialogue, a heads-up-display, really a whole bunch of things. This is different from game design, which is about creating and fine tuning a player-based system to be engrossing and engaging. Game development is challenging, involving time management, a sense of scale, and a knack for rapid implementation of ideas.
