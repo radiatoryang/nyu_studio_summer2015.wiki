@@ -73,3 +73,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 - Alex Romoff
 - http://lextheflex.itch.io/poetic-landscape
+
+--
+- Will Zhou
+- http://plusfuture.itch.io/game-dev-summer-2015-hw1
