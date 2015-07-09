@@ -74,7 +74,7 @@ Game development is the work of making an idea happen and really decide how the 
 Game design is important, but it does not really mean anything until it has been developed into playable systems and contents.
 
 --
-Daniel Kimsey’s Journal:
+Daniel Kimsey’s Journal
 
 	The various roles England listed held no surprises in and of themselves, but reading an article that actually addressed so many was unexpected. I’ve rarely seen most of these positions get the mention they deserve. That said there are still quite a few that weren’t listed, as the comments indicate. For myself, I am most interested in creative and conceptual positions, though I believe having even a basic understanding of the roles the rest of your team take on is extremely beneficial.
 
