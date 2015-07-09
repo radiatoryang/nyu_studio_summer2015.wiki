@@ -31,7 +31,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
       
           
-                 
+***          
+
+***       
 
 ### WEEK 1 TUESDAY (7/7)
 ### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
