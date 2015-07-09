@@ -36,3 +36,13 @@ Game development is about implementing the design of the game. It involves creat
 Ryan's Journal:
 
 I was surprised by how complex a seemingly simple game object could merit so much consideration. The role of the gameplay programmer sounds the most interesting to me. I imagine there's more variety in that person's job than, say, a network programmer. Game development is hard. As evidenced by the long list of programmers at a big company, there are a lot of people involved in making a game. There is a lot of programming for creating gameplay, UI, and other features such as customization. Game developers also spend a lot of time in software like Unity building the world envisioned by designers and drawn by artists. The designer decides how objects in the game are supposed to work, what the mechanics are, and what the players objectives will be. The developer, on the other hand, executes the designer's decisions using his or her software and programming expertise.
+
+--
+Pedro' Journal
+
+Game development is a hard and difficult task that involves processes from the creation of an idea /concept of the game to the players’ interaction with the final version of the game.  So it’s not surprising the game development process requires several roles from different disciplines, like art, design, business or programming among others, to be completed.  These can be done by one or several individuals depending on the individual skill level and the scope of the game.  Among the roles, personally CEO sounds like the most fun and QA tester the most boring.
+
+Game design is part of the whole game development process.  Usually relies on a game concept to craft the mechanics, obstacles and rewards to make a game – which tend to be documented on a game design document.  
+
+--
+
