@@ -52,3 +52,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 - Michelle
 - http://mig88.itch.io/homework1
+
+--
+
+- Alicia
+- http://lnx.cx/~astott/winter
