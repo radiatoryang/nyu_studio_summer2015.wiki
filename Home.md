@@ -65,3 +65,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 - Max
 - http://ikki.itch.io/poetic-landscape
+
+--
+- Danny Kim
+- http://dekay.itch.io/poetic-landscape
