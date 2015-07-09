@@ -72,3 +72,8 @@ The role of "Legal" somehow surprised me, I have not consider a "Legal" role ser
 Game development is the work of making an idea happen and really decide how the game feel is. It is not easy. Not only professional skills like coding or drawing, but also experience of which is good for the game. There is thousands of ways to code a jump function, and they are different for the gameplay. 
 
 Game design is important, but it does not really mean anything until it has been developed into playable systems and contents.
+
+--
+Daniel Kimsey’s Journal
+	The various roles England listed held no surprises in and of themselves, but reading an article that actually addressed so many was unexpected. I’ve rarely seen most of these positions get the mention they deserve. That said there are still quite a few that weren’t listed, as the comments indicate. For myself, I am most interested in creative and conceptual positions, though I believe having even a basic understanding of the roles the rest of your team take on is extremely beneficial.
+	Based on our classroom discourse and without getting into an argument of semantics, I would say that game development is finding answers to questions.  The developer takes the ideas, concepts, and instructions of the designer and determines how to effectively implement them. To this end, a good developer must be able to quickly understand the desired goal, exercise lateral thinking to derive a solution for attaining that goal, and finally successfully apply said solution. This is a great deal of hard work and responsibility. As such, a good game designer will avoid swamping developers with poorly thought out ideas and requests, and instead provide well-conceived, suitably detailed ‘blueprints’ for the game.
