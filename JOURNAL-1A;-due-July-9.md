@@ -54,3 +54,12 @@ Jillian's Journal:
 Most of the dev roles were not surprising; however, the degree of specialization in which the roles were divided in was. I prefer creative roles focusing in either art direction or programming. Customer support sounds the least appealing.   
 Game development is bringing a game into the world, from designing to production to publishing. In a larger team, developers can specialize in one role, while in smaller teams, developers may have to perform several roles. However, all developers should be literate in the general process of development and how roles functions so that they can effectively communicate with their team. It’s easier to communicate within a smaller team, but harder to juggle multiple roles. Though your individual responsibility is smaller in a larger team, it is harder to communicate with everyone.   
 Game development addresses all pieces and steps before and while a game is released, while game design is the describing the system of the game piece/step. 
+
+--
+Danny Kim’s Journal:
+
+None of the roles listed really surprised me. Creating any type of big project requires a long list of roles to complete the job. The most interesting roles for me were the Creative Director and Writer jobs and the worst were Legal and Customer Support.
+
+Game development is about trying to put the vision of the game into a finished product. Usually consisting of a team of people, however, smaller indie game development can consist of only one person. Making games is hard because it involves the cohesion of so many different skills. Programming, 3D art and animation, Sound and Writing are just a few of the skills required to make a game. 
+
+Game design focuses on creativity, how the game will flow, and how players will interact with the game. Game design is about the big picture, the vision of what the game should become once it is complete. Game development is just taking that vision and putting it all together with art, sound, programming, marketing, publishing etc. 
