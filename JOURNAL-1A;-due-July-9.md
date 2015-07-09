@@ -48,3 +48,9 @@ Game design is part of the whole game development process.  Usually relies on a 
 Michelle's Journal
 
 There are no roles that surprised me. Customer support definitely sounds like the worst role to me, while I'm drawn to roles such as writer and game play programmer. I'd say that game development can be defined as designing and creating all different aspects of a game, such as story, programming, controls, collisions, implementing new ideas, testing, lots of failures, etc. To me, game designers come up with the ideas of how things are supposed to work, and the developers actually implement these ideas. For example, game designers can come up with a combat system for a game, and the developers will have to actually design the controls and make sure everything works.
+
+--   
+Jillian's Journal:
+Most of the dev roles were not surprising; however, the degree of specialization in which the roles were divided in was. I prefer creative roles focusing in either art direction or programming. Customer support sounds the least appealing.
+Game development is bringing a game into the world, from designing to production to publishing. In a larger team, developers can specialize in one role, while in smaller teams, developers may have to perform several roles. However, all developers should be literate in the general process of development and how roles functions so that they can effectively communicate with their team. It’s easier to communicate within a smaller team, but harder to juggle multiple roles. Though your individual responsibility is smaller in a larger team, it is harder to communicate with everyone.
+Game development addresses all pieces and steps before and while a game is released, while game design is the describing the system of the game piece/step. 
