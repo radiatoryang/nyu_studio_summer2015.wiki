@@ -45,4 +45,6 @@ Game development is a hard and difficult task that involves processes from the c
 Game design is part of the whole game development process.  Usually relies on a game concept to craft the mechanics, obstacles and rewards to make a game – which tend to be documented on a game design document.  
 
 --
+Michelle's Journal
 
+There are no roles that surprised me. Customer support definitely sounds like the worst role to me, while I'm drawn to roles such as writer and game play programmer. I'd say that game development can be defined as designing and creating all different aspects of a game, such as story, programming, controls, collisions, implementing new ideas, testing, lots of failures, etc. To me, game designers come up with the ideas of how things are supposed to work, and the developers actually implement these ideas. For example, game designers can come up with a combat system for a game, and the developers will have to actually design the controls and make sure everything works.
