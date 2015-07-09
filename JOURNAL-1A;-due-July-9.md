@@ -63,3 +63,12 @@ None of the roles listed really surprised me. Creating any type of big project r
 Game development is about trying to put the vision of the game into a finished product. Usually consisting of a team of people, however, smaller indie game development can consist of only one person. Making games is hard because it involves the cohesion of so many different skills. Programming, 3D art and animation, Sound and Writing are just a few of the skills required to make a game. 
 
 Game design focuses on creativity, how the game will flow, and how players will interact with the game. Game design is about the big picture, the vision of what the game should become once it is complete. Game development is just taking that vision and putting it all together with art, sound, programming, marketing, publishing etc. 
+
+--
+Jun Ma's Journal:
+
+The role of "Legal" somehow surprised me, I have not consider a "Legal" role seriously in game development process before. I like the roles about gameplay a lot, such as level and combat designer, gameplay and AI programmer. The worst ones for me are Monetization designer and CEO, sounds like not care of the game at all.
+
+Game development is the work of making an idea happen and really decide how the game feel is. It is not easy. Not only professional skills like coding or drawing, but also experience of which is good for the game. There is thousands of ways to code a jump function, and they are different for the gameplay. 
+
+Game design is important, but it does not really mean anything until it has been developed into playable systems and contents.
