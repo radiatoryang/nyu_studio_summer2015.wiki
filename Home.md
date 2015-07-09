@@ -81,3 +81,6 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 - Jun Ma
 - http://jun610.com/nyu-summer/hw1-landscape.html
+--
+- Daniel Kimsey
+-http://longleggedone.itch.io/poeticlandscape
