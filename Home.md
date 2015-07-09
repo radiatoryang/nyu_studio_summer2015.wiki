@@ -18,6 +18,21 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+### 
+
+# WEEK 1B
+### HOMEWORK: "text adventure"
+* complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
+* complete the text adventure lab; add additional rooms, reskin the world with your own locations and room descriptions, and add at least one more gate
+
+# JOURNAL 1B
+
+### ADD HOMEWORK BELOW
+
+      
+          
+                 
+
 ### WEEK 1 TUESDAY (7/7)
 ### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
 * a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
