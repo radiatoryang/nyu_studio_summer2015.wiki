@@ -77,3 +77,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 - Will Zhou
 - http://plusfuture.itch.io/game-dev-summer-2015-hw1
+
+--
+- Jun Ma
+- http://jun610.com/nyu-summer/hw1-landscape.html
