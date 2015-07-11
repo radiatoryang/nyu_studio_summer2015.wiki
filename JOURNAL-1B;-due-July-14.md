@@ -17,3 +17,10 @@ Software studies focus on the investigation of processes, function, form and cul
 
 ***
 
+Daniel Kimsey
+
+The 10 in 10PRINT is referencing the starting line number, which by convention was typically in multiples of 10. This was to allow ease of maneuvering through the code and referencing lines. Because we can now locate lines of code by attached labels, specifying line numbers is no longer necessary.
+
+The 10PRINT code works by ordering the display, or 'printing', of a character, in this case either a forward or back slash, repeatedly and randomly until the program stops running. The 205.5 is present because math for the Commodore used floats, which would automatically be rounded down, and the numeric designation for \ and / are 205 and 206, respectively. So the random function pseudo-randomly (according to a seed value) adds a value between 0 and 1 to 205.5, which after rounding will result in a 205 or 206 result.
+
+Software and platform studies are both integral to game development. With the focus of software studies on the shape and context of code, and the focus of platform studies on the elements which allow code to run, a game developer versed in both will have a breadth of knowledge and perspective to apply to their craft. 
