@@ -34,3 +34,13 @@ The "10" is the line number. This provides a reference for the GOTO function to 
 The 10PRINT line prints out a maze one character at a time over the course of 15 seconds. "205.5+RND(1)" is there too generate each character; CHR$(205) will return the graphic resembling "\" and CHR$(206) will return the one resembling "/". 
 
 Software studies focuses on the high level characteristics of code such as form, function and context in which it is written. Platform studies focuses on the hardware and software (operating system) used to execute code.  Using both of these systems to examine game development, one can deepen his or her understanding both of a game's code and its platform. This understanding can help produce better games and better platforms to support the creative freedom of developers. 
+
+***
+
+Sarah Doukakos
+
+10 indicates the line number, which was helpful for going back to an earlier line since some systems didn’t allow users to scroll back. We don’t use it today because we can attach a label to a certain line instead of a line number. 
+
+The 10PRINT code generates a maze-like pattern which is a result of the way rounding was indicated with slashes (\ or /). The random (RND) function returns a number between 0 and 1. The 205.5 float would be rounded to either 205 or 206, creating the pattern of slashes. 
+
+Software studies looks at the cultural forces and technical limitations that shape code, and how programming is shaped by human experiences. Platform studies looks at the hardware and operating systems that software runs on. Both shape game development since there are certain values, hardware limitations, and methods that are accepted as the basis on which games are created. 
