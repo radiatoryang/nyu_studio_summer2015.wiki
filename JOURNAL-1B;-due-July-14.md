@@ -23,4 +23,14 @@ The 10 in 10PRINT is referencing the starting line number, which by convention w
 
 The 10PRINT code works by ordering the display, or 'printing', of a character, in this case either a forward or back slash, repeatedly and randomly until the program stops running. The 205.5 is present because math for the Commodore used floats, which would automatically be rounded down, and the numeric designation for \ and / are 205 and 206, respectively. So the random function pseudo-randomly (according to a seed value) adds a value between 0 and 1 to 205.5, which after rounding will result in a 205 or 206 result.
 
-Software and platform studies are both integral to game development. With the focus of software studies on the shape and context of code, and the focus of platform studies on the elements which allow code to run, a game developer versed in both will have a breadth of knowledge and perspective to apply to their craft. 
+Software and platform studies are both integral to game development. With the focus of software studies on the shape and context of code, and the focus of platform studies on the elements which allow code to run, a game developer versed in both will have a breadth of knowledge and perspective to apply to their craft.
+
+***
+
+Ryan Cavanaugh
+
+The "10" is the line number. This provides a reference for the GOTO function to return to the line. We no longer use line numbers in code; specific lines of code can be referenced using a label or function.
+
+The 10PRINT line prints out a maze one character at a time over the course of 15 seconds. "205.5+RND(1)" is there too generate each character; CHR$(205) will return the graphic resembling "\" and CHR$(206) will return the one resembling "/". 
+
+Software studies focuses on the high level characteristics of code such as form, function and context in which it is written. Platform studies focuses on the hardware and software (operating system) used to execute code.  Using both of these systems to examine game development, one can deepen his or her understanding both of a game's code and its platform. This understanding can help produce better games and better platforms to support the creative freedom of developers. 
