@@ -29,7 +29,7 @@ Software and platform studies are both integral to game development. With the fo
 
 Ryan Cavanaugh
 
-The "10" is the line number. This provides a reference for the GOTO function to return to the line. We no longer use line numbers in code; specific lines of code can be referenced using a label or function.
+The "10" is the line number. This provides a reference for the GOTO function to re-execute the line. We no longer use line numbers in code; specific lines of code can be referenced using a label or function.
 
 The 10PRINT line prints out a maze one character at a time over the course of 15 seconds. "205.5+RND(1)" is there too generate each character; CHR$(205) will return the graphic resembling "\" and CHR$(206) will return the one resembling "/". 
 
