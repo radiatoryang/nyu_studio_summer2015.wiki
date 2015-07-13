@@ -32,7 +32,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
       
           
 ***          
-
+- Ryan
+- http://caramount.itch.io/text-adventure?secret=Sk89aBuNGS3fznHybc5QaRn3Z4
 ***       
 
 ### WEEK 1 TUESDAY (7/7)
@@ -63,7 +64,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 --
 - Ryan
-- http://caramount.itch.io/homework1
+- http://caramount.itch.io/poeticlandscape?secret=F1odmWBGMDNcGCGSZ4QKG56c6w
 
 --
 
