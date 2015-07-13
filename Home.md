@@ -35,6 +35,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - Ryan
 - http://caramount.itch.io/text-adventure?secret=Sk89aBuNGS3fznHybc5QaRn3Z4
 
+--
+- Harry
+- http://harryrabinowitz.itch.io/marvel-premiere-text-adventure?secret=rsHdimGqMcFOqgEgMc8l5NVUMsU
+
+--
+
 ***       
 
 ### WEEK 1 TUESDAY (7/7)
