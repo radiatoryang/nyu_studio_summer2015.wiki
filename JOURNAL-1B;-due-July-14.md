@@ -44,3 +44,9 @@ Sarah Doukakos
 The 10PRINT code generates a maze-like pattern which is a result of the way rounding was indicated with slashes (\ or /). The random (RND) function returns a number between 0 and 1. The 205.5 float would be rounded to either 205 or 206, creating the pattern of slashes. 
 
 Software studies looks at the cultural forces and technical limitations that shape code, and how programming is shaped by human experiences. Platform studies looks at the hardware and operating systems that software runs on. Both shape game development since there are certain values, hardware limitations, and methods that are accepted as the basis on which games are created. 
+   
+***   
+Jillian Zhong   
+The “10” is the line number. It is there so that the line can be easily referenced by the program as well as found when editing. We do not use similar practices today, because we can attached labels rather than using non-descript line numbers.   
+The program is a loop that runs until the user stops it, printing out either “\” or “/” each time it passes through the loop. 205 is “\” and 206 is “/” so depending on what decimal the random function generates, the program will round up or down from 205.5 and print a symbol.   
+Software studies concern the cultural as well as technical components of the history and practical usage of software (code), while platform studies concern the physical components that run software. Both are relevant to game development, as they cover the cultural impact of technical limitations and innovations in video games.   
