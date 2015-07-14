@@ -52,6 +52,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - Jillian Zhong   
 - http://jzhong.itch.io/text-adventure   
 
+--
+- Max Stein
+- http://ikki.itch.io/text-adventure
+
 ***   
 
 ### WEEK 1 TUESDAY (7/7)
