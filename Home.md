@@ -69,6 +69,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - http://ailise.itch.io/unity-text-adventure
 
 ***   
+- Alex Romoff
+http://lextheflex.itch.io/textadventure
 
 ### WEEK 1 TUESDAY (7/7)
 ### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
