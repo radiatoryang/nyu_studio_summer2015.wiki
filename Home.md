@@ -41,7 +41,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - http://caramount.itch.io/text-adventure?secret=Sk89aBuNGS3fznHybc5QaRn3Z4
 
 --
-- Harry
+- Harry Rabinowitz
 - http://harryrabinowitz.itch.io/marvel-premiere-text-adventure?secret=rsHdimGqMcFOqgEgMc8l5NVUMsU
 
 --
