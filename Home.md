@@ -1,4 +1,9 @@
-CHROME USERS: you will need to re-enable NPAPI support so you can load Unity web players. Follow the steps here: https://support.google.com/chrome/answer/6213033?hl=en
+RESOURCES:
+- 10PRINT PDF http://10print.org/
+- how to enable Unity web player in Chrome https://support.google.com/chrome/answer/6213033?hl=en
+- Unity Cheat Sheet http://radiatoryang.github.io/unity-cheat-sheet/
+- Autodesk Maya, free 3 year student edition http://www.autodesk.com/education/free-software/maya
+- SourceTree, our free Git client of choice https://www.sourcetreeapp.com/
 
 TO TURN IN JOURNALS:
 - click the Journal page for the correct journal of that week, and then click "Edit"
