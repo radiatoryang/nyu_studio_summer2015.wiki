@@ -73,3 +73,11 @@ Platform studies is the study of systems that run software, such as hardware and
 
 ***
 
+Danny Kim: 
+
+The 10 in 10 Print designated the conventional starting line number in BASIC. Numbering in numerations of 10 allowed for easier reference when going back to the code. More modern languages allow attaching a label to the target instead of a line number, which is more convenient to branch out to a particular statement.
+
+The 10 PRINT CHR$(205.5+RND(1)); : GOTO 10 line of code produces a pattern of characters one line at a time using forward and back slashes filling the screen until the program is ended. RND is a function that returns a pseudo-random number between 0 and 1. 205.5 is used because all math in Commodore BASIC used floating point numbers, which would be rounded down
+pseudo-randomly adding a value of 0 or 1 to 205.5
+
+Software studies may include the considerations and reading of code, however it generally focuses on the study of the process of code and it’s cultural context. Platform studies focuses on the physical hardware and software the code runs on in a lower level. Both are important to game development in that they look at code on cultural and technical level. 
