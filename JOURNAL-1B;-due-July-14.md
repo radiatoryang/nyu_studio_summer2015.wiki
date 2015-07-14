@@ -61,3 +61,15 @@ The 10PRINT program ‘endlessly’ and randomly (RND) prints the corresponding 
 
 Platform studies is the study specific physical devices we execute software on and how we relate to them in cultural, historical, and practical contexts. Software studies also addresses these contexts, but instead examines the software and their programming languages that are used on platforms, but are not necessarily tied exclusively to any specific one.
  
+***
+
+Harry Rabinowitz
+
+The 10 in the 10PRINT code signifies the line number, specifically the starting line number of the code. In BASIC, using line numbers in multiples of 10 allowed coders to more easily navigate and adjust the code, as there was no scrolling or attached numbers like there is now.
+
+What the 10PRINT code actually does is print the forwardslash and backslash characters. It prints these two characters randomly, over and over until the program stops. The reason the function is random has to do with the number 205.5. 205.5 was used instead of 205 because BASIC only accepted floats. Because the code is randomly adding values between 0 and 1 with RND(1), the ending value will either be 205.5 or 206.6, rounded to 205 or 206. In BASIC, 205 and 206 happen to correspond to the forwardslash and backslash characters. 
+
+Platform studies is the study of systems that run software, such as hardware and operating system. Software studies is more a humanities, focused on the history, cultural impact, limitations, and meaning of code in our world. Both are important to game designers and developers.
+
+***
+
