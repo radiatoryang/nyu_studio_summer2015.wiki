@@ -47,8 +47,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 - Daniel Kimsey
 - http://longleggedone.itch.io/textadventure?secret=fVVo5iujnQsSuWzDrxy2iJalEo
+   
+--   
+- Jillian Zhong   
+- http://jzhong.itch.io/text-adventure   
 
-***       
+***   
 
 ### WEEK 1 TUESDAY (7/7)
 ### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
