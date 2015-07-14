@@ -58,7 +58,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 --
 - Sarah Doukakos
-- http://sarahchimera.itch.io/text-adventure
+- http://sarahchimera.itch.io/text-adventure?secret=wvpdOKd9KiQxWwaWXfKUPRidJ8E
 
 --
 - Pedro Mont
