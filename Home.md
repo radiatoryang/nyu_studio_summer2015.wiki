@@ -60,6 +60,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - Sarah Doukakos
 - http://sarahchimera.itch.io/text-adventure
 
+--
+- Pedro Mont
+- http://montpedro.itch.io/create-your-own-adventure
+
 ***   
 
 ### WEEK 1 TUESDAY (7/7)
