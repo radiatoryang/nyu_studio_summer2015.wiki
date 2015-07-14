@@ -25,6 +25,19 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 2A: "treasure hunting"
+* complete the back-side of the Vector worksheet
+* read 10PRINT ch. 15
+* upload your Unity project to a public Git repo (see the Git handout), LINK TO IT BELOW
+* build a top-down treasure hunting game (see the handout), LINK TO IT BELOW
+
+### JOURNAL: 
+
+### ADD YOUR HOMEWORK BELOW THIS LINE:
+
+
+
+
 # WEEK 1B
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
