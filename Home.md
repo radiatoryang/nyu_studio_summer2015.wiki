@@ -26,13 +26,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ### 
 
 # WEEK 2A: "treasure hunting"
-* download and install Maya by Thursday
+* download and install and activate Maya by Thursday
 * complete the back-side of the Vector worksheet
 * read 10PRINT ch. 15, do the journal
 * upload your Unity project to a public Git repo (see the Git handout), LINK TO IT BELOW
 * build a top-down treasure hunting game (see the handout), LINK TO IT BELOW
 
-### JOURNAL: 
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-2A;-due-July-16
 
 ### ADD YOUR HOMEWORK BELOW THIS LINE:
 
