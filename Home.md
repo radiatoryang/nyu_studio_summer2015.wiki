@@ -40,6 +40,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - http://harryrabinowitz.itch.io/marvel-premiere-text-adventure?secret=rsHdimGqMcFOqgEgMc8l5NVUMsU
 
 --
+- Daniel Kimsey
+- http://longleggedone.itch.io/textadventure?secret=fVVo5iujnQsSuWzDrxy2iJalEo
 
 ***       
 
