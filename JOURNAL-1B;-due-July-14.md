@@ -49,4 +49,15 @@ Software studies looks at the cultural forces and technical limitations that sha
 Jillian Zhong   
 The “10” is the line number. It is there so that the line can be easily referenced by the program as well as found when editing. We do not use similar practices today, because we can attached labels rather than using non-descript line numbers.   
 The program is a loop that runs until the user stops it, printing out either “\” or “/” each time it passes through the loop. 205 is “\” and 206 is “/” so depending on what decimal the random function generates, the program will round up or down from 205.5 and print a symbol.   
-Software studies concern the cultural as well as technical components of the history and practical usage of software (code), while platform studies concern the physical components that run software. Both are relevant to game development, as they cover the cultural impact of technical limitations and innovations in video games.   
+Software studies concern the cultural as well as technical components of the history and practical usage of software (code), while platform studies concern the physical components that run software. Both are relevant to game development, as they cover the cultural impact of technical limitations and innovations in video games.  
+
+***
+
+Alicia Stott
+
+The function of the first “10” in the 10PRINT code is to indicate the line the program is beginning on. It is there to make the program more readily editable and readable to its programmer and any subsequent one. It was thought that writing lines in increments of 10 was best in the event additional code needed to be added in between. More contemporary languages do not use this convention both because computers have more memory and thus much larger programs can be written on them and because ‘labels’ can now be used instead as reference points within the code.
+
+The 10PRINT program ‘endlessly’ and randomly (RND) prints the corresponding ASCII character to either the number 205 or 206 (/ and \ respectively) to create a maze like appearance on its display. 205.5 is utilized because BASIC relies on floats and by either adding or subtracting from that number the program either rounds down from .5 or up between anything greater than .5 to 1.  
+
+Platform studies is the study specific physical devices we execute software on and how we relate to them in cultural, historical, and practical contexts. Software studies also addresses these contexts, but instead examines the software and their programming languages that are used on platforms, but are not necessarily tied exclusively to any specific one.
+ 
