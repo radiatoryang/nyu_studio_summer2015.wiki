@@ -81,3 +81,10 @@ The 10 PRINT CHR$(205.5+RND(1)); : GOTO 10 line of code produces a pattern of ch
 pseudo-randomly adding a value of 0 or 1 to 205.5
 
 Software studies may include the considerations and reading of code, however it generally focuses on the study of the process of code and it’s cultural context. Platform studies focuses on the physical hardware and software the code runs on in a lower level. Both are important to game development in that they look at code on cultural and technical level. 
+
+***
+Alex Romoff:
+
+The 10 in 10 PRINT is a reference to the line number. It was primarily used as an organizational tool. Today’s code writing programs are anything but BASIC (ha ha!) and have a fluidity to them and an ease of use that allows us to no longer need such conventions as labeling lines of code for easier access.
+This famous line of code printed a series of ‘/’s and ‘\’s in a pattern until interrupted. In BASIC each symbol was assigned a numerical value, the two for the above symbols being 205 and 206. BASIC only dealt with floats and therefore 205.5 was used.
+Of course both software studies and platform studies are relevant to game development. It’s very simple really: games need software; games need platforms. The code itself, the software, is crucial to the game development process, as are the platforms (the engines, the systems etc).
