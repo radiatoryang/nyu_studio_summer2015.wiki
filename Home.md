@@ -26,8 +26,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ### 
 
 # WEEK 2A: "treasure hunting"
+* download and install Maya by Thursday
 * complete the back-side of the Vector worksheet
-* read 10PRINT ch. 15
+* read 10PRINT ch. 15, do the journal
 * upload your Unity project to a public Git repo (see the Git handout), LINK TO IT BELOW
 * build a top-down treasure hunting game (see the handout), LINK TO IT BELOW
 
