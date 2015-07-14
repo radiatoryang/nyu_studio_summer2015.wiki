@@ -56,6 +56,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - Max Stein
 - http://ikki.itch.io/text-adventure
 
+--
+- Sarah Doukakos
+- http://sarahchimera.itch.io/text-adventure
+
 ***   
 
 ### WEEK 1 TUESDAY (7/7)
