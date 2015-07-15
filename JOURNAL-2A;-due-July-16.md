@@ -32,3 +32,10 @@ Figure 15.5 (four walls) feels less elegant and lack simplicity because the PETS
 The random sound section is to point out that is more complex to manage sounds than graphics on Commodore 64 BASIC.
 
 ---
+Harry Rabinowitz
+
+The Commodore 64 emulator has a few limitations versus the original 64, mostly in hardware, but a few in software as well. For one, modern keyboard do not match up to the 64 graphical characters, and rebinding them to match is a pain using emulation. Additionally, modern LED screens display 64 programs differently, making the pixels “overly crisp”.
+
+The 10PRINT in figure 15.5 is a worse variant of the original 10print. Because the thickness of the lines can vary in this code, the maze created is visually messy. Additionally, the code is much longer and less elegant.
+
+The ending section on random sounds is there to prove a point about coding, BASIC, and the POKE command. It is showing how the same knowledge used to create 10PRINT can be used to create musical tones on the 64, and how this process is similar but more challenging.
