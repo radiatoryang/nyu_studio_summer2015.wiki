@@ -90,6 +90,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - Alex Romoff
 http://lextheflex.itch.io/textadventure
 
+--
+- Danny Kim
+http://dekay.itch.io/textadventure
+
+
 ### WEEK 1 TUESDAY (7/7)
 ### HOMEWORK: "poetic landscape" (due on THURSDAY 7/9) must include:
 * a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
