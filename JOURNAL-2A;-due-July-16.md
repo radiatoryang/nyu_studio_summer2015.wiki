@@ -21,3 +21,13 @@ The limitations in a Commodore 64 Emulator are based in hardware, as the author 
 The figure in 15.5 is a worse version of 10PRINT, as the code is more complex and the resulting pattern looks jarring and lacks the feeling of symmetry and simplicity that the 10PRINT code has.
 
 I think the sound section in this chapter is demonstrating the complexity required to create a randomly generated set of sounds as compared to a randomly generated image. 
+
+---
+Pedro Mont
+
+The Commodore 64 emulators have hardware limitations: (1) Modern keyboards don’t have Commodore 64 keyboards’ graphic characters and remapping is not straight forward, (2) Composite video monitor felt more bright than current LED screens and (3) Pixels drawn by emulator are overly crisp compared to the original. 
+
+Figure 15.5 (four walls) feels less elegant and lack simplicity because the PETSCII wall characters are not numerically adjacent to each other, so it cannot be addressed with a single number and a random like the original 10PRINT.
+
+The random sound section is to point out that is more complex to manage sounds than graphics on Commodore 64 BASIC.
+---
