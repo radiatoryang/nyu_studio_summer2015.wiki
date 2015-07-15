@@ -30,4 +30,5 @@ The Commodore 64 emulators have hardware limitations: (1) Modern keyboards donâ€
 Figure 15.5 (four walls) feels less elegant and lack simplicity because the PETSCII wall characters are not numerically adjacent to each other, so it cannot be addressed with a single number and a random like the original 10PRINT.
 
 The random sound section is to point out that is more complex to manage sounds than graphics on Commodore 64 BASIC.
+
 ---
