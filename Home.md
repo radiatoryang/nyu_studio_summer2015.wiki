@@ -39,6 +39,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 - Harry Rabinowitz
 - (INCOMPLETE / BROKEN. New build TBA) http://harryrabinowitz.itch.io/treasurehuntweek2a-broken?secret=ZjvVcxrMq7nsSyOGnbkkD9ghRw
+- (INCOMPLETE / BROKEN. New build TBA) https://github.com/HarryRabinowitz/SunkenTreasureNF
 
 --
 
