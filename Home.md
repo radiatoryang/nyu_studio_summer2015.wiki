@@ -71,9 +71,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 -http://longleggedone.itch.io/treasurehunt?secret=nKgSh21frbECVTG9ytEdMVLfAlw
 
 --   
--Jillian Zhong   
--http://jzhong.itch.io/sunken-treasure   
--https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure   
+- Jillian Zhong   
+- http://jzhong.itch.io/sunken-treasure   
+- https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure   
 
    
 # WEEK 1B
