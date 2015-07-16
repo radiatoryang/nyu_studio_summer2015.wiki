@@ -39,3 +39,12 @@ The Commodore 64 emulator has a few limitations versus the original 64, mostly i
 The 10PRINT in figure 15.5 is a worse variant of the original 10print. Because the thickness of the lines can vary in this code, the maze created is visually messy. Additionally, the code is much longer and less elegant.
 
 The ending section on random sounds is there to prove a point about coding, BASIC, and the POKE command. It is showing how the same knowledge used to create 10PRINT can be used to create musical tones on the 64, and how this process is similar but more challenging.
+
+---
+Alicia Stott
+
+The limitations outlined in the chapter are primarily hardware based. As the authors state, since the Commodore 64 is a unique machine that our contemporary hardware has difficulty mimicking the machine precisely, due to issues ranging from keyboard mapping to using a much older monitor or TV versus a newer LED screen which distorts the graphical display.
+
+It depends. As a more accurate representation of a traditional maze structure it does this much better, but aesthetically it’s less appealing both visually and in the code, as the eponymous 10PRINT is more elegant on both fronts.
+
+The Random Sound section is included as an example of how BASIC is much more suited for graphical programming rather than something like music and a way of demonstrating how much more complex these non-graphical programs are comparatively.
