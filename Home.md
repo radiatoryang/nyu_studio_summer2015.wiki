@@ -25,6 +25,17 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 2B: "rube goldberg machine"
+do the 3rd page (front/back) of the code worksheet
+read 10PRINT ch. 25 and do the journal
+build a Rube Goldberg machine with at least 7 phases
+- have 7+ different "phases"
+- change all default Unity colors, please, for the children
+- include school-appropriate music, Ok GO is banned
+- use 2+ models made in Maya, have them collide with things
+- camera can be static or parented to physics object
+- end with an object entering a trigger > that triggers a Particle System (look up particle systems)
+
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
 * complete the back-side of the Vector worksheet
