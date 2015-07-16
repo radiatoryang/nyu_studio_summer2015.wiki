@@ -59,6 +59,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - https://github.com/plusfuture/GDS.HW.Vector
 - http://plusfuture.itch.io/gds2k15-vector?secret=LZ0zNUfjBYAAmiMzFxU8REGus54
 
+--
+
+- Pedro Mont
+- https://github.com/pedromont/StudioClass (Work in Progress)
+
+--
+
 # WEEK 1B
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
