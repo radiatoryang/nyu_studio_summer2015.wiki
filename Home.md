@@ -92,6 +92,11 @@ Danny Kim
 - https://github.com/IamDannyKim/NYUDevStudio/tree/master/SunkenTreasure/SunkenTreasure
 - GameLogic is broken. For some reason Text is not showing.
 
+--
+Max Stein
+- http://ikki.itch.io/treasure-hunt (Broken, complications with text generation, cannot collect treasure)
+- https://github.com/MSIkki/TreasureHunt_Project
+
    
 # WEEK 1B
 ### HOMEWORK: "text adventure"
