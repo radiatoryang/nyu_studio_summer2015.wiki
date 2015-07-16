@@ -40,6 +40,14 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - camera can be static or parented to physics object
 - end with an object entering a trigger > that triggers a Particle System (look up particle systems)
 
+***
+
+ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
+
+***
+
+
+
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
 * complete the back-side of the Vector worksheet
