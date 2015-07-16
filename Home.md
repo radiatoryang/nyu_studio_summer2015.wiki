@@ -86,9 +86,9 @@ GameLogic is broken, all other functionality in place.
 
 --
 Danny Kim
-http://dekay.itch.io/sunkentreasure
-https://github.com/IamDannyKim/NYUDevStudio/tree/master/SunkenTreasure/SunkenTreasure
-GameLogic is broken. For some reason Text is not showing.
+- http://dekay.itch.io/sunkentreasure
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/SunkenTreasure/SunkenTreasure
+- GameLogic is broken. For some reason Text is not showing.
 
    
 # WEEK 1B
