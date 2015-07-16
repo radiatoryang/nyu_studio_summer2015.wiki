@@ -36,6 +36,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### ADD YOUR HOMEWORK BELOW THIS LINE:
 
+***
+- Harry Rabinowitz
+- (INCOMPLETE / BROKEN. New build TBA) http://harryrabinowitz.itch.io/treasurehuntweek2a-broken?secret=ZjvVcxrMq7nsSyOGnbkkD9ghRw
+
+--
 
 
 
