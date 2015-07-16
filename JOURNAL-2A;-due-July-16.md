@@ -62,3 +62,11 @@ While emulators can be useful to conceptualize the software aspects of a compute
 The 10 PRINT variant on figure 15.5 doesn’t seem as aesthetically pleasing. The code also seems more complex. It seems to lack the simplicity and elegance of the original. 
 
 I found the random sound section interesting in that in line 10 the programmer needs to set up the sound chip first and then require lines to set up the desired result. Seems a lot more complex then just writing one line of code. 
+   
+---   
+Jillian Zhong   
+   
+The limitations are based in hardware: the keyboard characters are printed differently on the Commodore 64 than a modern keyboard, the display quality on a composite monitor is different from a modern LED monitor.   
+The 10PRINT variant in figure 15.5 is not as elegant as the original 10PRINT in code and in design. This version chooses between 4 characters that are not adjacent, causing the code to be more complex and messy. The resulting design is maze-like; however, the variations of the thickness of the “walls” gives the design a messy appearance.   
+The random sounds example takes the idea of randomly selecting a character and printing it to randomly selecting a sound and playing it. The section shows how it is much more complex to do the equivalent of 10PRINT with sound.
+   
