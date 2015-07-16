@@ -82,7 +82,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 Alicia Stott
 https://github.com/ailise/TreasureGame
-GameLogic is broken, all other functionality in place.
+http://ailise.itch.io/treasure-game
+GameLogic is broken, wasn't recognizing collision and OnTriggerEnter code--currently blank, all other functionality in place.
 
 --
 Danny Kim
