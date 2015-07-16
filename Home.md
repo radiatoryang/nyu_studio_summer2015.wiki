@@ -79,6 +79,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - https://github.com/soliloquize/nyu_summer_week2A
 - http://jun610.com/nyu-summer/wk2a_sunken_treasure.html 
 
+--
+Alicia Stott
+https://github.com/ailise/TreasureGame
+GameLogic is broken, all other functionality in place.
+
    
 # WEEK 1B
 ### HOMEWORK: "text adventure"
