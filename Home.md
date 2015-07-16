@@ -75,7 +75,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - http://jzhong.itch.io/sunken-treasure   
 - https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure  
 
---Jun Ma
+--
+- Jun Ma
 - https://github.com/soliloquize/nyu_summer_week2A
 - http://jun610.com/nyu-summer/wk2a_sunken_treasure.html 
 
