@@ -38,7 +38,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ***
 - Harry Rabinowitz
-- (Basic functionality, go up + right) http://harryrabinowitz.itch.io/treasurehuntweek2av09?secret=NGes3ud8ViibmOSu6R9RyNDK9zs
+- (Basic functionality, go up + right, hold SPACE on capsule) http://harryrabinowitz.itch.io/treasurehuntweek2av09?secret=NGes3ud8ViibmOSu6R9RyNDK9zs
 - https://github.com/HarryRabinowitz/SunkenTreasureNF
 
 --
