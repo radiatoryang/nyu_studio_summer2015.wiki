@@ -48,3 +48,8 @@ The limitations outlined in the chapter are primarily hardware based. As the aut
 It depends. As a more accurate representation of a traditional maze structure it does this much better, but aesthetically it’s less appealing both visually and in the code, as the eponymous 10PRINT is more elegant on both fronts.
 
 The Random Sound section is included as an example of how BASIC is much more suited for graphical programming rather than something like music and a way of demonstrating how much more complex these non-graphical programs are comparatively.
+
+---
+Ryan Cavanaugh
+
+The authors bring up hardware limitations that come with an emulator such as how the modern day keyboard and monitor differ from those used with the original computer. The authors argue that the 10PRINT variant in figure 15.5 is less elegant for a couple reasons. Firstly, the characters are not adjacent to one another in the PETSCII character set as the "\" and "/" symbols are, so the code has to be a bit longer. Secondly, the maze that appears has walls of varying thickness thanks to certain lines being parallel and adjacent. This seems more messy. The "Random Sounds" section at the end is there to highlight how much easier it is Commodore 64 BASIC to work with sounds as opposed to graphics.
