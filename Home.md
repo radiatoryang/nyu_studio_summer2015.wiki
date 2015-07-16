@@ -73,7 +73,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --   
 - Jillian Zhong   
 - http://jzhong.itch.io/sunken-treasure   
-- https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure   
+- https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure  
+
+--Jun Ma
+- https://github.com/soliloquize/nyu_summer_week2A
+- http://jun610.com/nyu-summer/wk2a_sunken_treasure.html 
 
    
 # WEEK 1B
