@@ -26,9 +26,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ### 
 
 # WEEK 2B: "rube goldberg machine"
+
 1) do the 3rd page (front/back) of the code worksheet
+
 2) read 10PRINT ch. 25 and do the journal
+
 3) build a Rube Goldberg machine with at least 7 phases
+
 - have 7+ different "phases"
 - change all default Unity colors, please, for the children
 - include school-appropriate music, Ok GO is banned
