@@ -43,6 +43,9 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 --
 
+- Sarah Doukakos
+- (GameLogic script broken, but polish in) http://sarahchimera.itch.io/sunken-treasure?secret=NY38hVmLpp8n31fGJDJZ91lMUBM
+- https://github.com/SarahChimera/nyu_summer2015/tree/master/sunkenTreasure
 
 
 # WEEK 1B
