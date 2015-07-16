@@ -70,8 +70,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 -https://github.com/longleggedone/TreasureHunt.git
 -http://longleggedone.itch.io/treasurehunt?secret=nKgSh21frbECVTG9ytEdMVLfAlw
 
---
+--   
+-Jillian Zhong   
+-http://jzhong.itch.io/sunken-treasure   
+-https://github.com/jirrian/GameDevStudio/tree/master/Week2A/SunkenTreasure   
 
+   
 # WEEK 1B
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
