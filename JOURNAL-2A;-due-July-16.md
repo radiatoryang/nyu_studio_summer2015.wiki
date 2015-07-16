@@ -69,4 +69,12 @@ Jillian Zhong
 The limitations are based in hardware: the keyboard characters are printed differently on the Commodore 64 than a modern keyboard, the display quality on a composite monitor is different from a modern LED monitor.   
 The 10PRINT variant in figure 15.5 is not as elegant as the original 10PRINT in code and in design. This version chooses between 4 characters that are not adjacent, causing the code to be more complex and messy. The resulting design is maze-like; however, the variations of the thickness of the “walls” gives the design a messy appearance.   
 The random sounds example takes the idea of randomly selecting a character and printing it to randomly selecting a sound and playing it. The section shows how it is much more complex to do the equivalent of 10PRINT with sound.
+
+---
+Alex Romoff
+
+While emulators are great for recreating old technology it does come with some drawbacks. Here it seems to be hardware based. The keyboard used at the time was different than the one used now and therefore the interface is completely different and potentially confusing. 
+My smartass answer is that the original 10Print code is better because that’s the code the book is based on!
+The purpose of the random sound section at the end is to illustrate the difference in complexity between different aspects of coding despite the fact that the end product can seem relatively simple.
+
    
