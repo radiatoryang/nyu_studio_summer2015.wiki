@@ -47,6 +47,11 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - (GameLogic script broken, but polish in) http://sarahchimera.itch.io/sunken-treasure?secret=NY38hVmLpp8n31fGJDJZ91lMUBM
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/sunkenTreasure
 
+--
+
+- Ryan Cavnaugh
+- http://caramount.itch.io/treasure-hunt?secret=VX33sfBMEhbcjyghOIW20zGIxRg
+- https://github.com/caramount/TreasureHunting
 
 # WEEK 1B
 ### HOMEWORK: "text adventure"
