@@ -53,3 +53,12 @@ The Random Sound section is included as an example of how BASIC is much more sui
 Ryan Cavanaugh
 
 The authors bring up hardware limitations that come with an emulator such as how the modern day keyboard and monitor differ from those used with the original computer. The authors argue that the 10PRINT variant in figure 15.5 is less elegant for a couple reasons. Firstly, the characters are not adjacent to one another in the PETSCII character set as the "\" and "/" symbols are, so the code has to be a bit longer. Secondly, the maze that appears has walls of varying thickness thanks to certain lines being parallel and adjacent. This seems more messy. The "Random Sounds" section at the end is there to highlight how much easier it is Commodore 64 BASIC to work with sounds as opposed to graphics.
+
+---
+Danny Kim
+
+While emulators can be useful to conceptualize the software aspects of a computer, they lack the original hardware experience. The keyboard layout and commands are different and difficult to translate on a modern keyboard. What we see on a screen will also be different from the TV screen used on the Commodore 64.
+
+The 10 PRINT variant on figure 15.5 doesn’t seem as aesthetically pleasing. The code also seems more complex. It seems to lack the simplicity and elegance of the original. 
+
+I found the random sound section interesting in that in line 10 the programmer needs to set up the sound chip first and then require lines to set up the desired result. Seems a lot more complex then just writing one line of code. 
