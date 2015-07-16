@@ -85,7 +85,8 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 --
 
 - Pedro Mont
-- https://github.com/pedromont/StudioClass (Work in Progress)
+- https://github.com/pedromont/StudioClass (GameLogic broken)
+- http://montpedro.itch.io/treasurehunt
 
 --
 
