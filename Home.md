@@ -38,8 +38,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ***
 - Harry Rabinowitz
-- (INCOMPLETE / BROKEN. New build TBA) http://harryrabinowitz.itch.io/treasurehuntweek2a-broken?secret=ZjvVcxrMq7nsSyOGnbkkD9ghRw
-- (INCOMPLETE / BROKEN. New build TBA) https://github.com/HarryRabinowitz/SunkenTreasureNF
+- (Basic functionality) http://harryrabinowitz.itch.io/treasurehuntweek2av09?secret=NGes3ud8ViibmOSu6R9RyNDK9zs
+- (Old Code, will upload new code during class) https://github.com/HarryRabinowitz/SunkenTreasureNF
 
 --
 
