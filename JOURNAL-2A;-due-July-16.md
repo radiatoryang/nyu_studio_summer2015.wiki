@@ -77,4 +77,11 @@ While emulators are great for recreating old technology it does come with some d
 My smartass answer is that the original 10Print code is better because that’s the code the book is based on!
 The purpose of the random sound section at the end is to illustrate the difference in complexity between different aspects of coding despite the fact that the end product can seem relatively simple.
 
-   
+---
+Will Zhou
+
+The authors' limitations are rooted in hardware, not software. Current hardware can emulate Commodore 64 software with near-100% accuracy. The issue is the interface: modern keyboards don't match the 64's characters, and emulators require rebinding keys. Displays are also different: the Commodore used a CRT display while most modern displays are LCDs. This means that graphical rendering on LCDs has higher fidelity, which reveals the relative low-quality graphics of the time. Furthermore, the feel of typing on a specific keyboard with a specific screen specific to the 64 cannot be replicated.
+
+Fig 15.5 is neither worse nor better. The designs are different, so saying one is worse than the other is similar to claiming people can have taste in music. There's no bad taste in music because all of it is based on opinion. Likewise, the Fig 15.5 10POINT might be more aesthetically pleasing to someone that wants varied thickness in the lines, or likes more verbose code and dislikes the single line 10PRINT.
+
+The random sounds portion showed that using BASIC and Commodore 64 for musical production is much more complex than graphical applications. Although the process is somewhat similar to creating the graphical 10PRINT, it is much more in-depth and challenging. 
