@@ -3,3 +3,15 @@
 - what qualities make for a "good" port in game development?
 - describe one change the authors made to port 10PRINT to a different platform, and why they did that
 - what is an esoteric programming language? why do they exist?
+
+--
+
+Pedro Mont
+
+A good port in game development is one that manages to identify and preserve the essential qualities of the game in the new hardware.  Those qualities may be different from game to game (eg: art style, gameplay, pace, etc.), but it’s the overall package that makes the port “good” in relationship to the original.
+
+One of the changes the authors made to port 10PRINT into the Apple II was to use the slash and backslash characters, since the PETSCII diagonal lines from the Commodore 64 where not available at the Apple II.  The slash and backslash characters were not adjacent on the ASCII (47 and 92 respectively) so an additional multiplications were necessary for the code to work.  Even with the more complex Apple II code, the result is not exactly the same since the slash and backslash ends do not meet horizontally or vertically and cannot be drawn next to each other therefore showing a disconnected pattern.
+
+Esoteric programming languages are created code conventions that test the limit of the programming language design and have their own aesthetic properties.  For example PATH offers a syntactically constrained language.  According to the authors, the objective of such language is to confuse and amuse, but personally seems like a way for programmers to show superiority by bending current code “laws” or “conventions” to their will.
+
+--
