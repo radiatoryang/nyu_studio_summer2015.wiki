@@ -15,3 +15,12 @@ One of the changes the authors made to port 10PRINT into the Apple II was to use
 Esoteric programming languages are created code conventions that test the limit of the programming language design and have their own aesthetic properties.  For example PATH offers a syntactically constrained language.  According to the authors, the objective of such language is to confuse and amuse, but personally seems like a way for programmers to show superiority by bending current code “laws” or “conventions” to their will.
 
 --
+
+Daniel Kimsey
+
+The qualities of a "good" port depend upon its desired result. If the goal is to create as faithful a translation as possible, accuracy is highly valued, as is the invisibility of any necessary changes. If the goal is to create a similar experience while optimizing for a different system, improvements to the original design and creative use of the new hardware are preferable.
+
+A change made to 10PRINT in order to port it to TRS-80 Color Computer was the use of RND(0) instead of RND(1). This is because the RND command works differently, generating a random number between 1 and the given number. So RND(1) would always result in 1, while RND(0) gave a float between 1 and 0.
+
+Esoteric programming languages are those that eschew the accessibility, ease of use, readability, and efficiency of more commonly accepted languages, instead placing value in other qualities. They exist as a rejection of stagnation and an attempt to push the boundaries of programming through self-examination.
+
