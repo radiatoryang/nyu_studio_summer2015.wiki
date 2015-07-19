@@ -24,3 +24,9 @@ A change made to 10PRINT in order to port it to TRS-80 Color Computer was the us
 
 Esoteric programming languages are those that eschew the accessibility, ease of use, readability, and efficiency of more commonly accepted languages, instead placing value in other qualities. They exist as a rejection of stagnation and an attempt to push the boundaries of programming through self-examination.
 
+--   
+Jillian Zhong   
+A “good” port recognizes the characteristics that define the original game and successfully implements them in the new platform. At the same time, these features have to be optimized depending on the platform. A “good” port would balance technical requirements with faithfulness to the original, while placing emphasis on the defining characteristics of the original game.   
+The Apple II uses an implementation of BASIC that is similar to the Commodore 64’s. Although this makes the syntax of the port similar to the original, the Apple II has to use slash and backslash characters which do not have adjacent codes. This makes the code for the random selection between the characters longer and more complicated.   
+Esoteric programming languages are programming languages that may ignore the conventions of efficiency and readability. They were created to explore the limits of programming language design.   
+   
