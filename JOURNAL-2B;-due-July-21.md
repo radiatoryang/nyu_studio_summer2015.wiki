@@ -56,3 +56,12 @@ I think the best ports preserve not only the mechanics of a game but the game's 
 When porting 10PRINT to the Apple II, the authors were forced to use the slash and backslash characters for the maze walls, as the PETSCII characters are not available. This results in a more complex statement because the slash and backslash are not numbered adjacently in ASCII. Additionally, the maze it produces is not as compelling. Adjacent slashes and backslashes do not touch each other, so this would be a very easy maze.
 
 An esoteric programming languages are often difficult to read and understand languages which defy standard programming language rules. They are developed by programmers to experiment with programming language design and reveal aspects of canonical languages we may take for granted.
+
+--
+Alicia Stott
+
+A good port is one that stays as faithfully to the original game (mechanics, aesthetics, game feel, etc.) as possible despite differences in the original and new hardware. However, I believe in cases where the game is dated or was poorly translated or localized, that improving on the quality of the text is acceptable and in fact providing a more accurate translation in the case of games on the international market is another way of staying faithful to the original game.
+
+One of the changes the authors made in the case of porting 10PRINT to the Apple II is in having to add in additional mathematical properties to the code in order for it to mimic the result of running 10PRINT on the Commodore 64. This is because unlike the PETSCII on the Commodore 64, the ‘/’ and ‘\’ character values are not adjacent to one another and are instead 45 values apart. So the additional mathematical commands are used to circumvent this difference between the two hardware types.
+
+An esoteric programming language is created not for the purposes of efficiency or usability, but instead to push the limits of programming and code for the purposes of exploration, aesthetics, and/or commentary on programming and code itself.
