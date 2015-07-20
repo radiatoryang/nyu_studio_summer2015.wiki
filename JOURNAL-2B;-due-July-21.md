@@ -29,4 +29,13 @@ Jillian Zhong
 A “good” port recognizes the characteristics that define the original game and successfully implements them in the new platform. At the same time, these features have to be optimized depending on the platform. A “good” port would balance technical requirements with faithfulness to the original, while placing emphasis on the defining characteristics of the original game.   
 The Apple II uses an implementation of BASIC that is similar to the Commodore 64’s. Although this makes the syntax of the port similar to the original, the Apple II has to use slash and backslash characters which do not have adjacent codes. This makes the code for the random selection between the characters longer and more complicated.   
 Esoteric programming languages are programming languages that may ignore the conventions of efficiency and readability. They were created to explore the limits of programming language design.   
+
+--
+Danny Kim:
+
+A good port analyzes the qualities of the game and tries to find a balance that faithfully mimics the qualities of the original, while trying not to sacrifice the experience and spirit of gameplay. Good ports usually involve some sacrifices as well as some possible improvements to the original game.
+
+One change to 10 print used to port it to Perl was to use unicode characters 9585 and 9586 as the diagonal lines. Which helped produce a smilier result to 205.5+RND(1). Where a random number is selected between them. This in conjunction with using redo to loop back to the beginning and enclosing with curly braces produced an image with no gaps and made the image look more maze like. 
+
+Esoteric languages are programming languages that have their own unique aesthetic properties that are different from conventional programming conventions. Mostly they are created to test the boundaries of computer programming language.
    
