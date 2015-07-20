@@ -50,6 +50,7 @@ Esoteric programming is about exploring what can be done with code when ease of 
 
 --
 Ryan Cavanaugh
+
 I think the best ports preserve not only the mechanics of a game but the game's feel as well. This may mean adjusting the interface if the controls are different on the new platform or even adjusting the aesthetic if the method of display is radically different (such as a PC game ported to a VR platform).
 
 When porting 10PRINT to the Apple II, the authors were forced to use the slash and backslash characters for the maze walls, as the PETSCII characters are not available. This results in a more complex statement because the slash and backslash are not numbered adjacently in ASCII. Additionally, the maze it produces is not as compelling. Adjacent slashes and backslashes do not touch each other, so this would be a very easy maze.
