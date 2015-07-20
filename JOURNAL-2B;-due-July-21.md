@@ -39,3 +39,12 @@ One change to 10 print used to port it to Perl was to use unicode characters 958
 
 Esoteric languages are programming languages that have their own unique aesthetic properties that are different from conventional programming conventions. Mostly they are created to test the boundaries of computer programming language.
    
+---
+Sarah Doukakos
+
+A good port cuts to the core of a program and executes what is essential about it, while adapting to the new system it's used in. These often involve decisions about what elements are the most important, if improvements should be made, and considerations about the new hardware it's used on.
+
+For the Apple II, the character numbers had to be taken into consideration. The back and forward slashes weren’t next to each other but, were assigned the numbers 47 and 92. This changed the RND behavior as well, to make sure the result was either 47 or 92 for each character added. This added complexity to the formula for the sake of preserving a similar appearance.
+
+Esoteric programming is about exploring what can be done with code when ease of use or efficiency aren’t determining factors in “good” code.
+
