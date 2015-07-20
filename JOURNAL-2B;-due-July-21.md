@@ -37,7 +37,7 @@ A good port analyzes the aspects of the game and tries to find a balance that fa
 
 One change to 10 print used to port it to Perl was to use unicode characters 9585 and 9586 as the diagonal lines. Which helped produce a similar result to 205.5+RND(1). Where a random number is selected between them. This in conjunction with using redo to loop back to the beginning and enclosing with curly braces produced an image with no gaps and made the image look more maze like. 
 
-Esoteric languages are programming languages that have their own unique aesthetic properties that are different from conventional programming conventions. Mostly they are created to test the boundaries of computer programming language.
+Esoteric languages are programming languages that have their own unique aesthetic properties that are different from conventional programming design. Mostly they are created to test the boundaries of computer programming languages.
    
 ---
 Sarah Doukakos
