@@ -51,7 +51,7 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 -http://longleggedone.itch.io/rubegoldberg?secret=0mrW3ucBiLdNJBxK07vTqcnOo
 
 --
-Harry Rabinowitz 
+- Harry Rabinowitz 
 - https://github.com/HarryRabinowitz/Week2B_RubeGoldbergMachine
 - http://harryrabinowitz.itch.io/rubegoldbergmachineweek2b?secret=8onCVcGkojW4CDBJy46kH0Kkz0
 
