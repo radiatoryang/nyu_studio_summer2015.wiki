@@ -50,6 +50,13 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 -https://github.com/longleggedone/RubeGoldberg
 -http://longleggedone.itch.io/rubegoldberg?secret=0mrW3ucBiLdNJBxK07vTqcnOo
 
+--
+Harry Rabinowitz 
+- https://github.com/HarryRabinowitz/Week2B_RubeGoldbergMachine
+- http://harryrabinowitz.itch.io/rubegoldbergmachineweek2b?secret=8onCVcGkojW4CDBJy46kH0Kkz0
+
+
+--
 
 
 # WEEK 2A: "treasure hunting"
