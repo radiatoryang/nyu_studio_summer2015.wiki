@@ -68,7 +68,11 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 --   
 - Jillian Zhong   
 - http://jzhong.itch.io/rube-goldberg-machine   
-- https://github.com/jirrian/GameDevStudio/tree/master/Week2B/RubeGoldberg   
+- https://github.com/jirrian/GameDevStudio/tree/master/Week2B/RubeGoldberg  
+
+--
+- Alex Romoff
+- http://lextheflex.itch.io/rube-goldberg-failure (Broken particle effect and gravity) 
    
 
 # WEEK 2A: "treasure hunting"
