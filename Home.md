@@ -80,7 +80,7 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
    
 --
 - Jun Ma
-- http://jun610.com/nyu-summer/RubeGoldbergMachine_F.html (Animated camera. Cannot done by parenting or static.) 
+- http://jun610.com/nyu-summer/RubeGoldbergMachine_1.html (Animated camera. Cannot done by parenting or static.) 
 - http://jun610.com/nyu-summer/RubeGoldbergMachine.html [Try this if the above one is died in middle.]
 - https://github.com/soliloquize/wk2b_RubeGoldbergMachine
 
