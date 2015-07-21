@@ -65,3 +65,14 @@ A good port is one that stays as faithfully to the original game (mechanics, aes
 One of the changes the authors made in the case of porting 10PRINT to the Apple II is in having to add in additional mathematical properties to the code in order for it to mimic the result of running 10PRINT on the Commodore 64. This is because unlike the PETSCII on the Commodore 64, the ‘/’ and ‘\’ character values are not adjacent to one another and are instead 45 values apart. So the additional mathematical commands are used to circumvent this difference between the two hardware types.
 
 An esoteric programming language is created not for the purposes of efficiency or usability, but instead to push the limits of programming and code for the purposes of exploration, aesthetics, and/or commentary on programming and code itself.
+
+--
+Harry Rabinowitz
+
+A good port is game development is one that preserves the original, one that, as closely as can be, accurately runs original game on new hardware and software. A pitfall of many ports is attempted to improve upon the original or “simplify” it using new hardware.
+
+The authors ported 10PRINT onto the TRS-80 Color Computer and, in addition to making the changes they made porting to the Apple II, had to change the RND from RND(1) to RND(0). CoCo changed the RNG command from a random number including 0 to a random number between 1 and X. Meaning RND(1) will only ever choose 1. RND(0) on the other hand, selects a float between 0 and 1. Multiply that by 2, and you have something similar to the original 10PRINT.
+
+Esoteric programming languages are languages that may forgo standard simplicity and easy of use for other strengths, such as minimalism, beauty, or commentary on code itself. An example is PATH, a language that borrows from other esoteric languages and uses “\”, “/”, “v”, “^”, “<”, and “>” to move and flow the code.
+
+--
