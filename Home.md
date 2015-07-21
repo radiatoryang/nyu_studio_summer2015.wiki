@@ -80,7 +80,8 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
    
 --
 - Jun Ma
-- http://jun610.com/nyu-summer/RubeGoldbergMachine_2.html
+- http://jun610.com/nyu-summer/RubeGoldbergMachine_2.html  
+- http://jun610.com/nyu-summer/RubeGoldbergMachine.html 
 - https://github.com/soliloquize/wk2b_RubeGoldbergMachine
 
 
