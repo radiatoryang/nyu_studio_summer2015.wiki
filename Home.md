@@ -61,9 +61,9 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 - http://caramount.itch.io/rube-goldberg-machine?secret=p0KUVHkIwufbQagt2VDfB9KOnZM
 
 --
-- Sarah Doukakos
--
-- http://sarahchimera.itch.io/rube-goldberg?secret=3tYolsPRL8ZQECd9IWaD191QjYI
+-Sarah Doukakos
+-https://github.com/SarahChimera/nyu_summer2015/tree/master/mayaMasterpiece
+-http://sarahchimera.itch.io/rube-goldberg?secret=3tYolsPRL8ZQECd9IWaD191QjYI
 
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
