@@ -73,6 +73,10 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 --
 - Alex Romoff
 - http://lextheflex.itch.io/rube-goldberg-failure (Broken particle effect and gravity) 
+
+--
+- Max Stein
+- http://ikki.itch.io/rube-goldberg (Broken particle Emission)
    
 
 # WEEK 2A: "treasure hunting"
