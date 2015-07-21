@@ -78,6 +78,11 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 - Max Stein
 - http://ikki.itch.io/rube-goldberg (Broken particle Emission)
    
+--
+- Jun Ma
+- http://jun610.com/nyu-summer/RubeGoldbergMachine_2.html
+- https://github.com/soliloquize/wk2b_RubeGoldbergMachine
+
 
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
