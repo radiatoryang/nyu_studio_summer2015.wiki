@@ -58,3 +58,5 @@ User Stories:
 	Encounter and overcome problem:
 		Create audio of friend mentioning the big hill and Ryan saying he wants to find it
 		When the hill is encountered, play audio of Ryan being happy and some congratulatory text and maybe even visual effects 
+
+--
