@@ -84,6 +84,11 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 - http://jun610.com/nyu-summer/RubeGoldbergMachine.html 
 - https://github.com/soliloquize/wk2b_RubeGoldbergMachine
 
+--
+- Danny Kim
+- http://dekay.itch.io/rubegoldberg
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/Week2B/Week2B%20Project
+
 
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
