@@ -25,3 +25,29 @@
 *** 
 ADD YOUR ENTRIES BELOW HERE
 ***
+
+- Ryan Cavanaugh
+Ryan wants to race down the steepest hill in his neighborhood on his brand new skateboard, but he doesn't know where it is! He solves this problem by riding his skateboard around the neighborhood to find it.
+
+Tasks:
+- Build basic floorplan of neighborhood
+- Make model of Ryan on skateboard
+(May need to do Maya modeling for curved streets)
+
+User Stories:
+	Player recognize emotion/goal:
+		- Create audio of parents wishing a Happy Birthday and mentioning new skateboard
+		- Implement map of neighborhood in corner of screen that is illuminated as the player moves around
+	Movement:
+		- Implement skateboarding movement which is relative to grade and doesn't slide laterally
+		- Implement walking movement which allows for strafing (to avoid cars!)
+	Special verb:
+		- Add spacebar detection to switch between walking and skating
+		- Adjust max speed and character avatar when switch occurrs
+	Recognize game world:
+		- Model Ryan's house (where he starts) as the Hero prop
+		- Create a few plain models of houses to create neighborhood
+		- Model road block as detail prop to block off neighborhood sections in game
+	Encounter and overcome problem:
+		- Create audio of friend mentioning the big hill and Ryan saying he wants to find it
+		- When the hill is encountered, play audio of Ryan being happy and some congratulatory text and maybe even visual effects 
