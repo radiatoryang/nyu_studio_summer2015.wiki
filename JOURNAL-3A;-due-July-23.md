@@ -32,9 +32,9 @@ Ryan wants to race down the steepest hill in his neighborhood on his brand new s
 
 Tasks:
 
-Build basic floorplan of neighborhood
-Make model of Ryan on skateboard
-(May need to do Maya modeling for curved streets)
+	Build basic floorplan of neighborhood
+	Make model of Ryan on skateboard
+	(May need to do Maya modeling for curved streets)
 
 User Stories:
 
