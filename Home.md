@@ -90,9 +90,9 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 - https://github.com/IamDannyKim/NYUDevStudio/tree/master/Week2B/Week2B%20Project
 
 --
--Alicia Stott
--http://ailise.itch.io/rube-goldberg
--https://github.com/ailise/rubegoldberg
+- Alicia Stott
+- http://ailise.itch.io/rube-goldberg
+- https://github.com/ailise/rubegoldberg
 
 
 # WEEK 2A: "treasure hunting"
