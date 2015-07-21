@@ -65,7 +65,11 @@ ADD LINKS TO HOMEWORK (LINK TO GITHUB + LINK TO WEB PLAYER) BELOW HERE
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/mayaMasterpiece
 - http://sarahchimera.itch.io/rube-goldberg?secret=3tYolsPRL8ZQECd9IWaD191QjYI
 
---
+--   
+- Jillian Zhong   
+- http://jzhong.itch.io/rube-goldberg-machine   
+- https://github.com/jirrian/GameDevStudio/tree/master/Week2B/RubeGoldberg   
+   
 
 # WEEK 2A: "treasure hunting"
 * download and install and activate Maya by Thursday
