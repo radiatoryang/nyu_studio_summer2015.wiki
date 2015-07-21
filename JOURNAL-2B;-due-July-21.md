@@ -76,3 +76,9 @@ The authors ported 10PRINT onto the TRS-80 Color Computer and, in addition to ma
 Esoteric programming languages are languages that may forgo standard simplicity and easy of use for other strengths, such as minimalism, beauty, or commentary on code itself. An example is PATH, a language that borrows from other esoteric languages and uses “\”, “/”, “v”, “^”, “<”, and “>” to move and flow the code.
 
 --
+
+Alex Romoff
+
+A good port generally is one that maintains the core elements of the original. ‘Game feel’ is a key component of this. Additionally, should the technology you are porting to be superior, improvements are often ideal for a good port.
+When ported to the Apple II, the characters were not the same, and thus, 10PRINT was changed slightly in order to maintain the integrity of it yet maintain the original’s core elements. The assigned numbers for the front and back slash were no longer next to each other and because of that the code had to be modified.
+Esoteric programming languages exist as a way to sort of circumvent traditional programming languages. They are an unconventional and often inaccessible in order to examine and explore other aspects of coding.
