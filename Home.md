@@ -25,6 +25,16 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 3A: "prototype midterm project":
+- do your journal / task board planning first; be mindful of project scope (1 hour)
+- prototype player character movement system and special verb (1 hour)
+- sketch on paper, or block-out in Unity, basic shape of your game world (1 hour)
+- start making a character model in Maya, at least 50% (1 hour)
+
+***
+PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
+***
+
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
