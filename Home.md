@@ -35,6 +35,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 ***
 
+--
+
+- Pedro Mont
+- https://github.com/pedromont/midterm
+- http://montpedro.itch.io/playerpush (still need to assign trigger ONLY to luggage)
+
+--
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
