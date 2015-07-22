@@ -66,18 +66,23 @@ User Stories:
 Jose must go through the airport process in order to get to his gate on time.  He will need to navigate the check-in counter, go through the TSA checkpoint and finally finds his gate before the plane departs.
 
 User Stories:
+
 LEARN the process of going through the airport checkpoints:  
 - Design Jose and luggage
 - Add Timer set urgency to processes
+
 MOVE slowly through the airport checkpoints: 
 - Make Jose walk around the airport
 - Create airport layout
+
 PERFORM pushing luggage, other passenger and other obstacles to get to the gate
 - Create obstacles like luggage, passengers, lines, x-ray machines, counters, etc.
 - Design the line speed and airport obstacles
+
 RECOGNIZE the place as an airport
 - Craft airport-like scene, designing counter, terminal, gates 
 - Make TSA environment feel “real”; use the TSA Logo and colors
+
 ENCOUNTER checkpoints / gates to pass through the airport process
 - Jose will have to push the luggage into the gate, then push people to go through the TSA checkpoint and finally find the gate before the timer runs out
 - Hints (messages) will guide the player through the objectives
