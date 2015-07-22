@@ -88,4 +88,28 @@ ENCOUNTER checkpoints / gates to pass through the airport process
 - Hints (messages) will guide the player through the objectives
 
 --
---
+
+-Daniel Kimsey
+ It's time for bed and Daniel wants to change into his pajamas, but whenever he starts undressing a diabolical genie begins flying up from the earth's core really fast to do butt stuff to him. Flail Dan's limbs about and roll around to get those clothes off and those pjs on, before the genie reaches the surface and Dan has a bad time.
+
+LEARN of the situation Dan faces and what he must do
+-Create brief scene of genie model rising upwards spouting threats
+-Implement a genie tracker/timer across the top of the screen showing how long the player has before it arrives
+-Make use of appropriately terrifying/heart-pumping music
+
+MOVE through the environment to find Dan's pajamas 
+-Implement two movement modes, walking and rolling on side, with a way to toggle between them
+-Give Dan a simple jump ability while in walking mode
+-Map out nightmare style bedroom with obstacle locations
+
+PERFORM the act of flailing around Dan's limbs to take off and put clothing items
+-Create a user input to make Dan's limbs rotate rapidly
+-Have Dan's clothes fall off after enough limb movement, or be put on if they are nearby and he has nothing on
+
+RECOGNIZE Dan's surroundings as a child's bedroom warped nightmarishly by sheer panic and terror
+-Create bizarrely shaped/sized furniture and detail models 
+-Create one more detailed model marking the location of the final piece of Dan's pajamas (bed? toybox?)
+
+ENCOUNTER the problem of finding the pieces of Dan's pajamas and putting them on before time runs out
+-Create specific obstacle models Dan must roll under or jump over to reach his pajamas
+-Give the player hints on how to proceed, as well as periodic messages to indicate the genie's advance
