@@ -213,7 +213,7 @@ User stories:
 --
 Danny Kim
 
-Pitch: Danny explored an abandoned warehouse building in Brooklyn thinking he can take some cool photos, but the entrance was magically locked by some asshole and now has to try to find his way out. Danny has to explore the area breaking down doors in order to find an exit.
+Pitch: Danny explored an abandoned warehouse building in Brooklyn thinking he can take some cool photos, but the entrance was magically locked by some asshat and now has to try to find his way out. Danny has to explore the area breaking down doors in order to find an exit.
 
 task board: (1) Make script action to break down doors. (2) Build floor plan (3) animate(?) kicking action
 
