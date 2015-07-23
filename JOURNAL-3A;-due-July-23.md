@@ -234,16 +234,16 @@ Jillian must get out of the subway system but some station exits have been block
 
 >LEARN about the confusing maze-like nature of the subway system:  
 - environment - nearly identical trains and stations
-- minimal markers of place in maze
+- minimal markers of place in maze   
 MOVE with first person walking:   
 - adjust physics material and camera so controls feel like walking
-- make controls better (have direction camera is pointing be forward direction of player)
+- make controls better (have direction camera is pointing be forward direction of player)   
 PERFORM:   
 - implement button to get on train (action will only work if train at platform)
-- getting on train leads to next station
+- getting on train leads to next station   
 RECOGNIZE single platform subway station:   
 - make train car, columns, pipes, exit stairs, bench/trashcan/information boards (stuff on platform) in Maya
-- implement effect of infinitely long platform (place objects strategically and use triggers)
+- implement effect of infinitely long platform (place objects strategically and use triggers)   
 ENCOUNTER problem of getting out of subway system by navigating “maze”:   
 - design maze and code elements of each station (# of trains for each side of platform = branches in maze)
 - start and end stations have exit stairs
