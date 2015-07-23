@@ -126,3 +126,33 @@ ENCOUNTER the problem of finding the pieces of Dan's pajamas and putting them on
 -Create specific obstacle models Dan must roll under or jump over to reach his pajamas
 
 -Give the player hints on how to proceed, as well as periodic messages to indicate the genie's advance
+
+--
+
+- Sarah Doukakos
+
+Sarah has finally found the perfect spot to sit on the couch, but now her coffee is out of reach. She won’t move from the couch, but there is a convenient assortment of three objects nearby she can use to bring the coffee closer to her.
+
+Tasks
+
+LEARN via Environment
+- Room setting
+- Couch: Either an invisible box on the couch OR a “floor is hot lava” scenario
+- Table
+- TV
+
+MOVE in Set Place
+- Player character: Can lean, and move slightly within the couch range
+- Action: Model a cube for the lower half of movement, and a separate cube for the upper half/arms
+
+PERFORM moves like Throw/Nudge
+- Player can use objects
+- Throw 
+- Poke/nudge
+
+RECOGNIZE the situation through the Object/Environment creation
+- Super ball
+- Pool cue
+- Book
+
+ENCOUNTER the problem of limited player movement and OVERCOME it by clever use of surrounding objects
