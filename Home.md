@@ -89,6 +89,11 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - https://github.com/IamDannyKim/NYUDevStudio/tree/master/MIdTermProject/MidTermProject
 
 --
+- Jun Ma
+- https://github.com/soliloquize/nyu-summer-midTermProj
+- http://jun610.com/nyu-summer/prototype.html
+
+--
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
