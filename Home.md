@@ -46,6 +46,7 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - Ryan Cavanaugh
 - https://github.com/caramount/NeighborhoodExplorer
 - http://caramount.itch.io/movement-prototype?secret=mA54Dywkg071Q2s4eQp6Izm3Ig
+
 --
 # WEEK 2B: "rube goldberg machine"
 
