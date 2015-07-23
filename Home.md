@@ -48,6 +48,13 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - http://caramount.itch.io/movement-prototype?secret=mA54Dywkg071Q2s4eQp6Izm3Ig
 
 --
+
+- Harry Rabinowitz
+- https://github.com/HarryRabinowitz/Week3BMidtermMoveTest
+- http://harryrabinowitz.itch.io/midterm-move-test?secret=4ultxLIGUTLvL9RsQCwXof6NWk (WA speed, AD turning, QE balancing)
+
+--
+
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
