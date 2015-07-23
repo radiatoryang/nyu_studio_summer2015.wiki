@@ -57,6 +57,10 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - Max Stein
 - http://ikki.itch.io/mid-term-prototype (WASD to move, broken collectible triggers)
 
+--
+- Sarah Doukakos
+- http://sarahchimera.itch.io/midterm-prototype?secret=FTQbCcIt2T7EYcYiYHGIq6JX4
+-
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
