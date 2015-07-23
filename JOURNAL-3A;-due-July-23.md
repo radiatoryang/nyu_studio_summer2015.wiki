@@ -209,3 +209,22 @@ User stories:
     ENCOUNTER the problem of chasing the ray.
        - 1. Make ray stand out from the coral reef.
        - 2. Create starting UI element that tells players to take selfie with ray.
+
+--
+Danny Kim
+
+Pitch: Danny explored an abandoned warehouse building in Brooklyn thinking he can take some cool photos, but the entrance was magically locked by some asshole and now has to try to find his way out. Danny has to explore the area breaking down doors in order to find an exit.
+
+task board: (1) Make script action to break down doors. (2) Build floor plan (3) animate(?) kicking action
+
+User Stories:
+
+- LEARN: Why it’s not safe to go into abandoned building to take photographs even though it seems perfectly harmless. There is more than one way to get out of a building.
+
+- MOVE around in building. Top down view into different rooms. Watch out for holes and falling debris
+
+- PERFORM: Special kicks that magically knock down old wooden doors. (?) A jump to get past holes. 
+
+- RECOGNIZE: This is an abandoned building with debris and junk. The building doesn’t seem safe and you want to get out.
+
+- ENCOUNTER: Notice the door has been locked and you can’t get out. Follow exit signs and use intuition to find an exit.
