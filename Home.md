@@ -72,9 +72,10 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - http://lextheflex.itch.io/movement-demo (SPACE to attack) (Camera unparented in order to see movement)
    
 --
--Daniel Kimsey
--https://github.com/longleggedone/MovementPrototype.git
--http://longleggedone.itch.io/movementprototype?secret=4YWB9mr9bqfBhAdyPRuifae7s
+- Daniel Kimsey
+- https://github.com/longleggedone/MovementPrototype.git
+- http://longleggedone.itch.io/movementprototype?secret=4YWB9mr9bqfBhAdyPRuifae7s
+
 --
 # WEEK 2B: "rube goldberg machine"
 
