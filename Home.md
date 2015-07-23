@@ -77,6 +77,11 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - http://longleggedone.itch.io/movementprototype?secret=4YWB9mr9bqfBhAdyPRuifae7s
 
 --
+- Danny Kim
+- http://dekay.itch.io/midtermplayermove (jump not working correctly)
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/MIdTermProject/MidTermProject
+
+--
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
