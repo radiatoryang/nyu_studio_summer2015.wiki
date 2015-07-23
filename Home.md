@@ -32,6 +32,19 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - it must have ambient sound and 1+ player sound effects
 - banned: no Terrain tool, no Character Controller, no licensed property or comics or anime
 
+# WEEK 3B: "feature-complete midterm build"
+- link to: (1) your midterm github repo, (2) a Unity webplayer
+- aim for "feature complete", where the game is playable from start to finish... bugs and glitches are ok, and it is ok to cut features if you don't get around to finishing them
+
+***
+PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
+***
+
+
+     
+
+        
+
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
 - prototype player character movement system and special verb (1 hour)
