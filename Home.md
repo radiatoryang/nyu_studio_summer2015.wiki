@@ -66,6 +66,10 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - Jillian Zhong   
 - https://github.com/jirrian/SubwayExplorer    
 - http://jzhong.itch.io/midterm-prototype?secret=s54c0QmcgDVLXEvwFlS9PZJX0Y   
+
+--
+- Alex Romoff
+- http://lextheflex.itch.io/movement-demo (SPACE to attack) (Camera unparented in order to see movement)
    
 # WEEK 2B: "rube goldberg machine"
 
@@ -216,6 +220,12 @@ Danny Kim
 Max Stein
 - http://ikki.itch.io/treasure-hunt (Broken, complications with text generation, cannot collect treasure)
 - https://github.com/MSIkki/TreasureHunt_Project
+
+--
+
+Alex Romoff
+
+- http://lextheflex.itch.io/treasure-hunt (forgot to upload)
 
    
 # WEEK 1B
