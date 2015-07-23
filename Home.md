@@ -42,6 +42,11 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - http://montpedro.itch.io/playerpush (still need to assign trigger ONLY to luggage)
 
 --
+
+- Ryan Cavanaugh
+- https://github.com/caramount/NeighborhoodExplorer
+- http://caramount.itch.io/movement-prototype?secret=mA54Dywkg071Q2s4eQp6Izm3Ig
+--
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
