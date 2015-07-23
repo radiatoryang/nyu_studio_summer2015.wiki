@@ -227,4 +227,26 @@ User Stories:
 
 - RECOGNIZE: This is an abandoned building with debris and junk. The building doesn’t seem safe and you want to get out.
 
-- ENCOUNTER: Notice the door has been locked and you can’t get out. Follow exit signs and use intuition to find an exit.
+- ENCOUNTER: Notice the door has been locked and you can’t get out. Follow exit signs and use intuition to find an exit.   
+--   
+Jillian Zhong   
+Jillian must get out of the subway system but some station exits have been blocked. Navigate this surreal maze by choosing whether to take a train or not as it reaches the platform and eventually reach the station with an exit.   
+
+>LEARN about the confusing maze-like nature of the subway system:  
+- environment - nearly identical trains and stations
+- minimal markers of place in maze
+MOVE with first person walking:   
+- adjust physics material and camera so controls feel like walking
+- make controls better (have direction camera is pointing be forward direction of player)
+PERFORM:   
+- implement button to get on train (action will only work if train at platform)
+- getting on train leads to next station
+RECOGNIZE single platform subway station:   
+- make train car, columns, pipes, exit stairs, bench/trashcan/information boards (stuff on platform) in Maya
+- implement effect of infinitely long platform (place objects strategically and use triggers)
+ENCOUNTER problem of getting out of subway system by navigating “maze”:   
+- design maze and code elements of each station (# of trains for each side of platform = branches in maze)
+- start and end stations have exit stairs
+- clues to warn player if they are way off track/been to a station before ???   
+
+
