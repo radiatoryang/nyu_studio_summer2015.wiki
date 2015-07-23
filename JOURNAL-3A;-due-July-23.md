@@ -255,3 +255,19 @@ Jillian must get out of the subway system but some station exits have been block
 - clues to warn player if they are way off track/been to a station before ???   
 
 
+-- Jun Ma
+>Pitch:
+- The player is in a messed up sub-way car, people are blocking the door and leave some seats empty.
+- The player want to get it better.
+- The player fall in sleep and turns into a fairy with magical strength and can push people to some better positions.
+
+>Taks board:
+- model people sitting- won’t move
+- model people standing - can be pushed
+- model train environment ( the room, seats, door)
+- model main character (fairy), and build a particle system for the main character.
+
+>User stories:
+- I want to learn what is bad behavior in the sub-way train.
+- I want to change the people’s behavior in the sub-way train.
+- I want to experience flying and moving people around. [special verb]
