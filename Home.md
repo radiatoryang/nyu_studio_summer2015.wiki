@@ -25,6 +25,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# MIDTERM REQUIREMENTS:
+- make a *short* 2-4 minute autobiographical game
+- it must have 1+ gate (challenge or puzzle) and 1+ endings
+- 3D world with objects modeled from Maya: a player model, a wall module, a "hero" prop, a small "detail" prop
+- it must have ambient sound and 1+ player sound effects
+- banned: no Terrain tool, no Character Controller, no licensed property or comics or anime
+
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
 - prototype player character movement system and special verb (1 hour)
