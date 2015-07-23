@@ -156,3 +156,31 @@ RECOGNIZE the situation through the Object/Environment creation
 - Book
 
 ENCOUNTER the problem of limited player movement and OVERCOME it by clever use of surrounding objects
+
+
+
+
+--
+
+- Harry Rabinowitz
+
+DH must conquer the bunny hill before he is allowed on the ski-lift. Learn to balance, not fall-down, turn, and jump, and conquer the bunny hill without falling down!
+
+
+LEARN how to not fall on your face! LEARN balance!
+- Frustration in initial control. For example, you will fall down if you reach a certain speed. If you try to turn with a certain speed (less than going straight) you will fall. If you go over a jump without slowing down and entering the jump position, you will fall down. 
+
+MOVE down a ski-slope!
+- Snowboarding only.
+
+PERFORM awesome turns and jumps...eventually.
+- Turning “carving”, jumping, once you figure out how.
+
+RECOGNIZE the game world!
+- A scenic bunny hill filled with snow, trees, slopes, and the eye-catching ski-lift you will reach.
+
+ENCOUNTER difficulty not falling down!
+- The problem of control. As with learning to snowboard, learning to not fall on your face is hard. The in-game controls will mimic this difficulty. Hints will be given to the player via text (or VO).
+
+
+--
