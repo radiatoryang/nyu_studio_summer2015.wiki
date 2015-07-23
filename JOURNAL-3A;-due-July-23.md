@@ -228,6 +228,7 @@ User Stories:
 - RECOGNIZE: This is an abandoned building with debris and junk. The building doesn’t seem safe and you want to get out.
 
 - ENCOUNTER: Notice the door has been locked and you can’t get out. Follow exit signs and use intuition to find an exit.   
+
 --   
 Jillian Zhong   
 Jillian must get out of the subway system but some station exits have been blocked. Navigate this surreal maze by choosing whether to take a train or not as it reaches the platform and eventually reach the station with an exit.   
