@@ -189,18 +189,23 @@ ENCOUNTER difficulty not falling down!
 I want to take a selfie with this manta ray, but it's hard to catch because I am bad at swimming but the manta is good at swimming. I reach the ray by navigating through the reef and getting close enough to snap a selfie (the ray follows a set circular path).
 
 User stories:
+
     LEARN about what it feels like to dive for the first time.
-       -1. Make controlling movement feel difficult.
-       -2. Model a ray in Maya so that the player will feel wonder/amazement when chasing it.
+       - 1. Make controlling movement feel difficult.
+       - 2. Model a ray in Maya so that the player will feel wonder/amazement when chasing it.
+
     MOVE with normal lateral movement.
-       -1. Code lateral movement.
-       -2. Test lateral movement.
+       - 1. Code lateral movement.
+       - 2. Test lateral movement.
+
     PERFORM diving and moving through water.
-       -1. Code swimming up and down.
-       -2. Code "water-like" inertia.
+       - 1. Code swimming up and down.
+       - 2. Code "water-like" inertia.
+
     RECOGNIZE that we are underwater, diving in a coral reef.
-       -1. Model coral in Maya such that its recognizable as a coral reef.
-       -2. Code underwater fog and breathing bubbles.
+       - 1. Model coral in Maya such that its recognizable as a coral reef.
+       - 2. Code underwater fog and breathing bubbles.
+
     ENCOUNTER the problem of chasing the ray.
-       -1. Make ray stand out from the coral reef.
-       -2. Create starting UI element that tells players to take selfie with ray.
+       - 1. Make ray stand out from the coral reef.
+       - 2. Create starting UI element that tells players to take selfie with ray.
