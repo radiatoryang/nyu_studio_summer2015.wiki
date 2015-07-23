@@ -54,6 +54,8 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 - http://harryrabinowitz.itch.io/midterm-move-test?secret=4ultxLIGUTLvL9RsQCwXof6NWk (WA speed, AD turning, QE balancing)
 
 --
+- Max Stein
+- http://ikki.itch.io/mid-term-prototype (WASD to move, broken collectible triggers)
 
 # WEEK 2B: "rube goldberg machine"
 
