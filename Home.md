@@ -60,7 +60,9 @@ PUT CHARACTER MOVEMENT PROTOTYPE WEBPLAYERS BELOW HERE
 --
 - Sarah Doukakos
 - http://sarahchimera.itch.io/midterm-prototype?secret=FTQbCcIt2T7EYcYiYHGIq6JX4
--
+- https://github.com/SarahChimera/nyu_summer2015/tree/master/midtermPrototype
+
+--
 # WEEK 2B: "rube goldberg machine"
 
 1) do the 3rd page (front/back) of the code worksheet
