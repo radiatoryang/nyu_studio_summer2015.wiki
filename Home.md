@@ -41,8 +41,9 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 ***
 
 --
+
 - Sarah Doukakos
-- 
+- https://github.com/SarahChimera/nyu_summer2015/tree/master/midtermPrototype
 - http://sarahchimera.itch.io/final-midterm-prototype?secret=truik3Xu8RO1A3XmZ9YmSCTWmo
      
 
