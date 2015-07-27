@@ -46,7 +46,13 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/midtermPrototype
 - http://sarahchimera.itch.io/final-midterm-prototype?secret=truik3Xu8RO1A3XmZ9YmSCTWmo
      
+--
 
+- Pedro Mont
+- https://github.com/pedromont/midterm
+- http://montpedro.itch.io/airportrush
+
+--
         
 
 # WEEK 3A: "prototype midterm project":
