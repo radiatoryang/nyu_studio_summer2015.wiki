@@ -1,10 +1,10 @@
-# JOURNAL 4A: research for your final project
+# JOURNAL 4A: research for your final project 
 
-1) link to a YouTube video or screenshot of the game (don't embed)
-2) how the game generally works? controls?
-3) are there any procedural aspects to it? was it easy or hard to code?
-4) typical player reactions or strategy
-5) is it a good party game? is it short or simple? is it fun to watch? why or why not?
+1. link to a YouTube video or screenshot of the game (don't embed)
+2. how the game generally works? controls?
+3. are there any procedural aspects to it? was it easy or hard to code?
+4. typical player reactions or strategy
+5. is it a good party game? is it short or simple? is it fun to watch? why or why not?
 
 * Pedro:  research "PewPewPewPewPewPewPewPewPew"
 * Dan Kimsey:  research "Choice Chamber"
