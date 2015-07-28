@@ -6,6 +6,7 @@
 4. typical player reactions or strategy
 5. is it a good party game? is it short or simple? is it fun to watch? why or why not?
 
+
 * Pedro:  research "PewPewPewPewPewPewPewPewPew"
 * Dan Kimsey:  research "Choice Chamber"
 * Alicia:  research "Dear Esther"
