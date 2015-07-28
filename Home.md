@@ -95,6 +95,11 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - https://github.com/jirrian/SubwayExplorer   
 - http://jzhong.itch.io/subway-maze   
 
+--
+- Alex Romoff
+- http://lextheflex.itch.io/midterm-game
+- (github forthcoming ASAP)
+
 
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
