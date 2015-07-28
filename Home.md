@@ -100,6 +100,11 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://lextheflex.itch.io/midterm-game
 - (github forthcoming ASAP)
 
+--
+- Jun Ma
+- https://github.com/soliloquize/nyu-summer-midTermProj
+- http://jun610.com/nyu-summer/midTerm.html
+
 
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
