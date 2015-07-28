@@ -4,7 +4,7 @@
 2. how the game generally works? controls?
 3. are there any procedural aspects to it? was it easy or hard to code?
 4. typical player reactions or strategy?
-5. is it a good party game? is it short or simple? is it fun to watch? why or why not?
+5. is it a good party game? short or simple? fun to watch? why or why not?
 
 
 * Pedro:  research "PewPewPewPewPewPewPewPewPew"
