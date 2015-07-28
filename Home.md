@@ -88,7 +88,13 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - Danny Kim
 - http://dekay.itch.io/midtermproject
 - https://github.com/IamDannyKim/NYUDevStudio/tree/master/MIdTermProject/MidTermProject
-- incomplete. could not get collision working properly.
+- incomplete. could not get collision working properly.   
+   
+--    
+- Jillian Zhong
+- https://github.com/jirrian/SubwayExplorer   
+- http://jzhong.itch.io/subway-maze   
+
 
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
