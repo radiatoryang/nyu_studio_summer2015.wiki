@@ -1,7 +1,7 @@
 ### Individually, brainstorm 3+ PAIRS of user stories and responses, for your final project
 
-* Think about parties, and why people go to parties. What do people do at parties?
-* How would your game fit into a party? What kind of party? What kind of people?
+Think about parties, and why people go to parties. What do people do at parties?  
+How would your game fit into a party? What kind of party? What kind of people?    
 
 
 * e.g. "At a party, I want to feel (EMOTION)..." // "To cause (EMOTION), the game will let you..."
