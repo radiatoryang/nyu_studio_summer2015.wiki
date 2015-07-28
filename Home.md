@@ -84,6 +84,12 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://longleggedone.itch.io/get-those-jammies?secret=C4kykDsOnfC6vH8OLk7GKqYNNs
 - https://github.com/longleggedone/GameDevStudioMidterm.git
 
+--
+- Danny Kim
+- http://dekay.itch.io/midtermproject
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/MIdTermProject/MidTermProject
+- incomplete. could not get collision working properly.
+
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
 - prototype player character movement system and special verb (1 hour)
