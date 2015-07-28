@@ -75,6 +75,11 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://plusfuture.itch.io/gd-studio-summer-2015-midterm?secret=PEWDjqsNsgofCuw3B58Qftu6M
 - https://github.com/plusfuture/GDS.HW.Midterm
 
+--
+- Alicia Stott
+- https://github.com/ailise/midterm (Not feature complete :( Please see email from this morning)
+
+
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
 - prototype player character movement system and special verb (1 hour)
