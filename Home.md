@@ -59,6 +59,12 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://caramount.itch.io/neighborhood-explorer?secret=750l9ktIoWQKYYGI4QrI96zNnjY
 
 --
+
+- Harry Rabinowitz
+- https://github.com/HarryRabinowitz/MidtermWeek3B
+- http://harryrabinowitz.itch.io/dont-fall-experience-snowboarding-midterm-week-3b?secret=yUv1UMAIfcN8pskCxrAa3ZaeMXA
+
+--
         
 
 # WEEK 3A: "prototype midterm project":
