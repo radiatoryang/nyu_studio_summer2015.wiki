@@ -7,7 +7,7 @@ e.g. "At a party, I want to feel (EMOTION)..." // "To cause (EMOTION), the game 
 e.g. "At a party, I want to be able to (ACTIVITY)..." // "To (ACTIVITY), the game will let you..."   
 
 * example story: "At a party, I want to be able to IMPRESS OTHERS."
-* example design response: "To IMPRESS OTHERS, the game will let you GO INTO SLOW MOTION."
+* example design response: "To IMPRESS OTHERS, the game will let you GO INTO SLOW MOTION BECAUSE SLOW MOTION IS IMPRESSIVE."
 
 ***
 PUT YOUR RESPONSES BELOW HERE
