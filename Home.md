@@ -65,6 +65,9 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://harryrabinowitz.itch.io/dont-fall-experience-snowboarding-midterm-week-3b?secret=yUv1UMAIfcN8pskCxrAa3ZaeMXA
 
 --
+- Max Stein
+- https://github.com/MSIkki/MidTermProject
+- http://ikki.itch.io/mid-term (Broken winText)
         
 
 # WEEK 3A: "prototype midterm project":
