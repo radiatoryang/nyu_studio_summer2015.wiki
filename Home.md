@@ -68,7 +68,12 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - Max Stein
 - https://github.com/MSIkki/MidTermProject
 - http://ikki.itch.io/mid-term (Broken winText)
-        
+
+--
+
+- Will Zhou
+- http://plusfuture.itch.io/gd-studio-summer-2015-midterm?secret=PEWDjqsNsgofCuw3B58Qftu6M
+- https://github.com/plusfuture/GDS.HW.Midterm
 
 # WEEK 3A: "prototype midterm project":
 - do your journal / task board planning first; be mindful of project scope (1 hour)
