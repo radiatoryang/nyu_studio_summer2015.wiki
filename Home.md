@@ -53,6 +53,12 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 - http://montpedro.itch.io/airportrush
 
 --
+
+- Ryan Cavanaugh
+- https://github.com/caramount/NeighborhoodExplorer
+- http://caramount.itch.io/neighborhood-explorer?secret=750l9ktIoWQKYYGI4QrI96zNnjY
+
+--
         
 
 # WEEK 3A: "prototype midterm project":
