@@ -29,6 +29,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
 2. in journal page: research your assigned game https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-4A;-due-July-30
 3. in final project page: add user story brainstorms https://github.com/radiatoryang/nyu_studio_summer2015/wiki/FINAL,-user-stories---due-July-30
+- for help and code samples with Instantiation: http://docs.unity3d.com/Manual/InstantiatingPrefabs.html
 
 ***
 PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
