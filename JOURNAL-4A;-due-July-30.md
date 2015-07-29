@@ -44,4 +44,13 @@ From the videos and reviews, I can assume the levels were not procedurally gener
 PPPPPPPPP is a great party game!  The fact that you can make childish noises while playing the game makes it entertaining for the players as well as the spectators.  The interaction between the players who have to find a way to coordinate the jetpack / shooting movement without talking normally also makes it “fun”.  It's also worth mentioning that six month after launch due to low marketplace exposure, sales and trial download on the game were "few".
 
 
---
+--   
+Jillian Zhong   
+Panoramical: https://vimeo.com/88946422   
+The game is controlled by adjusting knobs or sliders on a special controller similar to a music controller. Adjusting the controller changes the soundscape of the game as well as the generated graphics.   
+
+The landscapes’ visual elements and sound elements seem to be procedurally generated with certain parameters that correspond to the settings of the player’s controller. The idea is simple; however the complexity of the landscapes as well as the music make it seem hard to code.   
+
+The typical reaction is to explore by adjusting the knobs and seeing/hearing how it affects the output.
+Panoramical is a good party game because while the player is exploring the effects of adjusting the knobs, onlookers can enjoy the music and visuals. This could be similar to DJing at a party, except with dynamic visuals and accessible to almost everyone.   
+--   
