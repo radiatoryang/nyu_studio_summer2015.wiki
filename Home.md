@@ -43,6 +43,10 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 
 --     
          
+- Jillian Zhong   
+- https://github.com/jirrian/GameDevStudio/tree/master/Week4A/ProcGenTechDemo   
+- http://jzhong.itch.io/proc-gen-world-demo   
+   
 ***     
        
 # MIDTERM REQUIREMENTS:
