@@ -70,6 +70,7 @@ To me, Bubsy 3D is not a good party game. The only redeeming “party game” qu
 
 --
 
+- Ryan Cavanaugh
 - https://www.youtube.com/watch?v=FD_SbJCQovU (first 2 minutes is enough)
 - Each player's screen has different dials, switches, and sliders. They receive instructions at the top of the screen to set these instruments to different values (such as "Set Hypo-Meter to 3") and often the instructions pertain to instruments on a different players screen (perhaps the "Hypo-Meter" is on someone else's screen). Players announce these instructions aloud so the player with the corresponding instrument will set it to the correct value. If the instructions are not followed fast enough, the team's ship will fall apart and the game is over.
 - I imagine there are procedural aspects, such as selecting among a variety of hardcoded instruments to display on each screen and generating instructions that correspond to those instruments. These aspects don't seem difficult to code, but I don't know how easy setting up the networked connection between players is.
