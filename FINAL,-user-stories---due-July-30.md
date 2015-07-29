@@ -43,3 +43,11 @@ PUT YOUR RESPONSES BELOW HERE
 - At friend's parties, I like to make people laugh. The player will be able to engage in dialogue with various NPCs using branching dialogue trees. The player can also collect items or point out things happening at the party to enhance their jokes and humor. Successful laughs increase relationship levels with NPCs.
 
 --
+
+- Ryan Cavanaugh
+- At a house party, I want to be able to MAKE FRIENDS
+- To MAKE FRIENDS, the game will force you to work in teams with random players.
+- At a house party, I want to feel COMFORTABLE
+- To feel COMFORTABLE, the game will feature beautiful visual effects to help you forget that you're UNCOMFORTABLE.
+- At a holidy party, I want to feel GENEROUS
+- To feel GENEROUS, the game will provide incentives for giving away resources collected in the game to other players.
