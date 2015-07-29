@@ -51,6 +51,7 @@ The game is controlled by adjusting knobs or sliders on a special controller sim
 
 The landscapes’ visual elements and sound elements seem to be procedurally generated with certain parameters that correspond to the settings of the player’s controller. The idea is simple; however the complexity of the landscapes as well as the music make it seem hard to code.   
 
-The typical reaction is to explore by adjusting the knobs and seeing/hearing how it affects the output.
+The typical reaction is to explore by adjusting the knobs and seeing/hearing how it affects the output.   
+
 Panoramical is a good party game because while the player is exploring the effects of adjusting the knobs, onlookers can enjoy the music and visuals. This could be similar to DJing at a party, except with dynamic visuals and accessible to almost everyone.   
 --   
