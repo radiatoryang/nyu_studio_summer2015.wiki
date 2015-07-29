@@ -33,3 +33,13 @@ PUT YOUR RESPONSES BELOW HERE
 
 
 --
+
+- Harry Rabinowitz
+
+- At a large / unfamiliar party, I like to pretend that I am engaged in something so that people don't realize I actually just don't have anyone to talk to. The game will have an "attention meter" (think Octodad) that constantly rises unless the player is doing something to appear happy and occupied.
+
+- At a loud party, I want to talk loud enough so that people can hear me. This only sometimes works. The game will have dialogue choices, but a series of quicktime button prompts associated with each choice. To be loud enough for the dialogue to be heard correctly, the player must complete the QTE successfully. Failing the QTEs results in awkward and misunderstood dialogue.
+
+- At friend's parties, I like to make people laugh. The player will be able to engage in dialogue with various NPCs using branching dialogue trees. The player can also collect items or point out things happening at the party to enhance their jokes and humor. Successful laughs increase relationship levels with NPCs.
+
+--
