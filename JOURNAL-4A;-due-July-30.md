@@ -54,3 +54,19 @@ The landscapes’ visual elements seem to be procedurally generated with certain
 The typical reaction is to explore by adjusting the knobs and seeing/hearing how it affects the output.   
 
 Panoramical is a good party game because while the player is exploring the effects of adjusting the knobs, onlookers can enjoy the music and visuals. This could be similar to DJing at a party, except with dynamic visuals and accessible to almost everyone.  
+
+--
+Harry Rabinowitz
+
+Bubsy 3D (full playthrough, no commentary) : https://www.youtube.com/watch?v=lQKDM13Il1s
+
+The play plays as Bubsy, enemy of woolies, trying to collect rocket ship parts to build a rocket (2 levels in, why Bubsy is doing this is unclear). The camera is third person, behind Bubsy, and changes based on terrain; you have no control over it. You move using 8 directional D-pad, but turning while moving forward proves difficult, turning in place is easier. X is to jump, while Triangle is to do a jump+glide. Square is to shoot atoms (a projectile) in a straight line to attack enemies.
+
+It appears to me that there are no procedural aspects to it. Even Bubsy states, when you walk over an arrow, boy these game designers sure are great, putting arrows to help you know where to go. In terms of coding, the team states that development was challenging as they had “no experience with controls or tools for drawing environments in 3D”.
+
+People didn’t like Bubsy 3D. At all. People still don’t like Bubsy 3D. It came out in November of 1996, after Super Mario 64 (September 96) and Crash Bandicoot (August 96), two platformers that completely blow Bubsy out of the water. For player strategies, because you cannot really turn and run at the same time, jumping and “air strafing”, moving left and right in the air, proves more effective than turning on the ground.
+
+To me, Bubsy 3D is not a good party game. The only redeeming “party game” quality of it is that it is broken down into levels, which can be completed in 4 – 10 minutes, good for switching between various people. Other than that, it is not enjoyable to play, mainly because of the frustrating controls and poor visuals. It is not fun to watch largely due to the same reasons: the visuals are not engrossing, nor do the player animations captivate an audience. 
+
+--
+
