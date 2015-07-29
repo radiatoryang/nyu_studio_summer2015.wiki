@@ -53,5 +53,4 @@ The landscapes’ visual elements and sound elements seem to be procedurally gen
 
 The typical reaction is to explore by adjusting the knobs and seeing/hearing how it affects the output.   
 
-Panoramical is a good party game because while the player is exploring the effects of adjusting the knobs, onlookers can enjoy the music and visuals. This could be similar to DJing at a party, except with dynamic visuals and accessible to almost everyone.   
---   
+Panoramical is a good party game because while the player is exploring the effects of adjusting the knobs, onlookers can enjoy the music and visuals. This could be similar to DJing at a party, except with dynamic visuals and accessible to almost everyone.  
