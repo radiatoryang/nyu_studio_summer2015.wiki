@@ -46,7 +46,16 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - Jillian Zhong   
 - https://github.com/jirrian/GameDevStudio/tree/master/Week4A/ProcGenTechDemo   
 - http://jzhong.itch.io/proc-gen-world-demo   
-   
+
+--
+
+- Harry Rabinowitz
+- https://github.com/HarryRabinowitz/Week4ALab
+- http://harryrabinowitz.itch.io/procgen-week4a-lab?secret=JF4teNMKeBID7y1Ub0n2ZheuioQ
+
+--
+
+
 ***     
        
 # MIDTERM REQUIREMENTS:
