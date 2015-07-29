@@ -22,3 +22,14 @@ PUT YOUR RESPONSES BELOW HERE
 - To STEAL SNACKS, the game will randomly assign snacks each player has to steal, and players can either focus on taking snacks they need, or depriving other players of said snacks. I call it "SNACKER NO SNACKING."
 
 --
+
+- Pedro Mont
+
+- At a club party, I like to dress up to impress other people.  The game will allow the player to customize their wardrobe to show off their best rags, because “clothes makes the man /woman”.
+
+- At a club party, I like to act like crazy because it is socially acceptable.  The game will allow you to dance like crazy, jump on tables, and sing off-key, because nobody is judging you at the party… kinda.
+
+- At a club party, I like to meet new people. The game will procedurally generate new people for the player to interact and who knows, you might actually hit it off with NPC[420]!
+
+
+--
