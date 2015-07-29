@@ -32,3 +32,16 @@ ADD YOUR RESPONSE BELOW HERE
 - I think a good party game has a degree of unexpected outcome, and it definitely executes on that. It's short and simple, but I don't think it has great replay value which would be important to a party game. Once you've played it you've seen the extent of what it offers.
 
 --
+
+Pedro Mont
+
+Review:  PewPewPewPewPewPewPewPewPew (https://youtu.be/wm4b20EgL7w)
+
+PPPPPPPPP is a 2D side-scrolling platform shooter where you and a partner take control the astronaut’s jetpack  and pistol as he traverses through a moving 2D side-scrolling levels filled neon-colored obstacles like spikes, stars, bubbles, triangles and blocks, some of which are destructible.  Each player uses a microphone as a controller: one talks / blows / taps on to the microphone to control the jetpack and avoid obstacles, and the other players shouts “pew pew” (or any other sound) to shoot the gun and destroy blocks and enemies.
+
+From the videos and reviews, I can assume the levels were not procedurally generated, and also assume that making the code relatively easy, as it was conceived in a GameJam weekend by two game designers (Josh Schonstal – programmer and Ian Brock – artist)
+
+PPPPPPPPP is a great party game!  The fact that you can make childish noises while playing the game makes it entertaining for the players as well as the spectators.  The interaction between the players who have to find a way to coordinate the jetpack / shooting movement without talking normally also makes it “fun”.  It's also worth mentioning that six month after launch due to low marketplace exposure, sales and trial download on the game were "few".
+
+
+--
