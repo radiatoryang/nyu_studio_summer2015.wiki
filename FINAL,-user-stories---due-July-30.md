@@ -51,3 +51,10 @@ PUT YOUR RESPONSES BELOW HERE
 - To feel COMFORTABLE, the game will feature beautiful visual effects to help you forget that you're UNCOMFORTABLE.
 - At a holidy party, I want to feel GENEROUS
 - To feel GENEROUS, the game will provide incentives for giving away resources collected in the game to other players.
+
+--
+
+-Daniel Kimsey
+- At a LAN party, I want to convince everyone that I am absolutely just another attendee and not an employee of an energy drink company sent to infiltrate and covertly advertise our newest product. To do so I'll show of my sick rig (that I absolutely made myself, I swear), my overclocking skills (dry ice is a thing, right), and just generally impress upon everyone there that I have anything more than the most superficial of knowledge of LAN culture. All while slipping as many cans into people's bags as possible.
+- At a costume party, I want to feel like a leader by thwarting the evil machinations of the host, whom I have discovered intends to kill off all the guests in increasingly devious ways. To do so I must take charge and guide the incredulous party-goers through a labyrinthine mansion full of traps, keep as many people alive and trusting me as possible, prevent anyone from running off on their own or forming splinter groups, and finally discover behind which costume the host hides!
+- At a death party, a.k.a. funeral, I want to successfully complete my years long master plan of faking my own death by disguising myself, sneaking a fake corpse into the casket, getting a good look at the faces of my covetous next of kin when my lawyer quietly informs them that the deceased's will makes no mention of them, and slipping out with nobody the wiser. 
