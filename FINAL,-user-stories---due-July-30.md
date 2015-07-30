@@ -64,10 +64,13 @@ PUT YOUR RESPONSES BELOW HERE
 Danny Kim
 
 At a It’s The End Of The World, And I Feel Fine party I want to get WASTED as fast as possible.
+
 The World will end in a few hours from an unavoidable Earth destroying asteroid. The goal of the game is to get wasted so you won’t feel a thing when it happens. The player consumes as much drugs and alcohol as possible, stealing from other people and finding secret stashes. 
 
 At a Summer BBQ party I want to make sure all my guests are satisfied and happy. 
+
 To make sure my guests are satisfied and happy I need to make sure there is enough food and entertainment. Making sure there is enough food on the grill, drinks in the ice bucket and set up activities for guests. 
 
 At a COSPLAY party I want to FIT IN, since I forgot to get dressed up.
+
 To fit in, I steal different parts of other people’s costume to create my own. Will have to interact with people and see what parts of their costumes you can steal and take them when they are not paying attention. When the costume is complete, I feel like I’m part of the party. 
