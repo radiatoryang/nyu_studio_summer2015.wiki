@@ -99,3 +99,9 @@ To feel COMMUNITY, the game will enable everyone to participate at once: two peo
 
 - At a house party, I want to be able to GET DRUNK.
 To GET DRUNK, the game will generate random numbers, each of which corresponds to a task you must complete within a certain timeframe, WarioWare style. You race your friend (on the same keyboard), and the loser takes a shot. 
+
+--
+- Alicia Stott
+- At a party, I want to have a high TURNOUT. To have a high TURNOUT, I would have the game be team based with as many teams as we can make of 2-4 people (so groups of friends can easily have enough people) and have it take place outside somewhere easily accessible to as many people as possible.
+- At a party, I want to MAKE NEW FRIENDS. To MAKE NEW FRIENDS, I would have a game include mechanics that let people use information about themselves to play. They could perhaps write down something about themselves as they enter the party, put it in a hat or something, and then take out another slip of someone else's and they have to figure out who it belongs to by talking to everyone without directly asking about what's on the paper.
+- At a party, I want to HEAR NEW MUSIC. To HEAR NEW MUSIC, I would have a game that used a computer and large display to show some kind of music library or service and party-goers would auction up drinks to see who gets to play their music choices next. There would be some kind of display for who put up the last number of drinks (say 3) and the next person would have to drink 4 or more in order to change the music to what they want.
