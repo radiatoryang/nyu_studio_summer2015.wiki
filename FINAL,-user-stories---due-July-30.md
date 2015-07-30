@@ -110,3 +110,11 @@ To GET DRUNK, the game will generate random numbers, each of which corresponds t
 - At a party I want to escape from my problems. My party game will be fun and lighthearted and therefore take the player’s mind off of real life.
 At a party I want to feel included. My party game will be easy to pick up and play so that everyone, regardless of skill or video game experience, will be able to enjoy it.
 At a party I want to compete, be it over the attention of a girl or a game of beer pong. My party game will pit at least two players against each other.
+   
+--   
+- Jillian Zhong   
+- At a house party, I want to be able to LAUGH AT FRIENDS. The game will make the player do some weird interaction to complete the game and amuse onlookers.   
+- At a larger house party, I want to PEOPLE WATCH. The game will bring attention to the variety of people around without having everyone focusing on an individual too much.   
+- At a family party, I want to get to know family friends and relatives. The game will be more collaborative than competitive and be accessible to younger/older and less experienced players.   
+   
+--
