@@ -29,9 +29,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### READ + JOURNAL: "What do Prototypes Prototype"
 
-### PROTOTYPE something (in Maya or Unity)
-- this homework is less structured... YOU need to decide what to work on
+### PROTOTYPE something digital (in Maya or Unity)
+- this homework is less structured... YOU need to decide what homework to give yourself, and we will talk about whether you gave yourself good homework or bad homework
 - make something that fits into what your team talked about, focus on an ASPECT of a game rather than making a full-fledged game
+- e-mail each other (or chat or whatever) to discuss what is good to prototype
 
 OK prototyping focuses:      
 - "can 1 player to use the keyboard, and 1 player to use the mouse, to do ____?" (design)
@@ -43,7 +44,7 @@ BAD prototyping focuses:
 - "I'm going to make a Unity terrain" (bad, you already know how to do this)
 - "I want to play with lists" (bad, this is purely technical, nothing to do with a design)
 
-### CONCEPTUALIZE 5 notecards (or slips of paper), each with a single word 
+### BRAINSTORM: write 5 notecards (or slips of paper), each with a single word or concept that relates to a game concept
 - for example: "cooperative", "microphone", "angry", "chair", "milk"
 - we will use this for brainstorming activities on Tuesday... if you don't do this, you are kinda giving up control over your group project
 
