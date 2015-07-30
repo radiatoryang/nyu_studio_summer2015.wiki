@@ -90,6 +90,7 @@ To fit in, I steal different parts of other people’s costume to create my own.
 - To make the game(s) feel WORTH THE REWARD, for completing the game(s) successfully, you're granted extra points/items/customization features/etc. to keep the player wanting more to collect and rub in their competitor's face.
 
 --
+- Will Zhou
 - At a wine tasting party, I want to feel SNOOTY.
 To feel SNOOTY, the game will let you see objects' pricetags and reject them based on those prices.
 
