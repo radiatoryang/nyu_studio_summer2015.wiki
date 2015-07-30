@@ -83,6 +83,10 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - http://ailise.itch.io/procgendemo
 - Doesn't rotate; Wall instantiation not working
 
+--
+- Max Stein
+- http://ikki.itch.io/procedural-generator
+
 ***     
        
 # MIDTERM REQUIREMENTS:
