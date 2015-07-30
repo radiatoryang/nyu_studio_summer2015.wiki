@@ -87,6 +87,11 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - Max Stein
 - http://ikki.itch.io/procedural-generator
 
+-- 
+- Jun Ma
+- https://github.com/soliloquize/wk4a
+- http://jun610.com/nyu-summer/ProGenDemo.html
+
 ***     
        
 # MIDTERM REQUIREMENTS:
