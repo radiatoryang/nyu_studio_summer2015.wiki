@@ -92,6 +92,11 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - https://github.com/soliloquize/wk4a
 - http://jun610.com/nyu-summer/ProGenDemo2.html 
 
+--
+- Will Zhou
+- http://plusfuture.itch.io/gds-procgen-hw?secret=Rjo6HWLwNGEf5r6JaNHKo3voizg
+- https://github.com/plusfuture/GDS-HW-ProcGen
+
 ***     
        
 # MIDTERM REQUIREMENTS:
