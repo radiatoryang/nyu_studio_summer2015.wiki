@@ -77,6 +77,12 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/proceduralGeneration
 - Absolutely none of this works. Couldn't complete steps 4-6.
 
+--
+- Alicia Stott
+- https://github.com/ailise/WorldTechDemo
+- http://ailise.itch.io/procgendemo
+- Doesn't rotate; Wall instantiation not working
+
 ***     
        
 # MIDTERM REQUIREMENTS:
