@@ -88,3 +88,13 @@ To fit in, I steal different parts of other people’s costume to create my own.
 - In a literal Party Game, I like for the game(s) within to be SHORT & SWEET and WORTH THE REWARD.
 - To make the game(s) feel SHORT & SWEET, the game(s) would focus on one straightforward goal with simple, "pick-up-and-play" control (one or two buttons minimum), 2-8 character players at all times (to enforce a friendly/competitive environment), A standard run-time of 60 seconds maximum, and goals that are easy to comprehend, yet challenging to complete.
 - To make the game(s) feel WORTH THE REWARD, for completing the game(s) successfully, you're granted extra points/items/customization features/etc. to keep the player wanting more to collect and rub in their competitor's face.
+
+--
+- At a wine tasting party, I want to feel SNOOTY.
+To feel SNOOTY, the game will let you see objects' pricetags and reject them based on those prices.
+
+- At a housewarming party, I want to feel COMMUNITY.
+To feel COMMUNITY, the game will enable everyone to participate at once: two people compete, but viewers can give themselves an advantage in the next round they participate in depending on how much they heckle, rated by the competing players (not a video game).
+
+- At a house party, I want to be able to GET DRUNK.
+To GET DRUNK, the game will generate random numbers, each of which corresponds to a task you must complete within a certain timeframe, WarioWare style. You race your friend (on the same keyboard), and the loser takes a shot. 
