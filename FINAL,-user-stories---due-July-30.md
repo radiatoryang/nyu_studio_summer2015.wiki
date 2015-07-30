@@ -74,3 +74,17 @@ To make sure my guests are satisfied and happy I need to make sure there is enou
 At a COSPLAY party I want to FIT IN, since I forgot to get dressed up.
 
 To fit in, I steal different parts of other people’s costume to create my own. Will have to interact with people and see what parts of their costumes you can steal and take them when they are not paying attention. When the costume is complete, I feel like I’m part of the party. 
+
+--
+
+- Max Stein
+
+- At a Loud Party that I don't want to be a part of, I tend to feel more COMFORTABLE away from the action.
+- To feel COMFORTABLE, the game would feature an exaggerated method of literally dodging out of the way of droves of busy party-goers, to avoid getting TOO CAUGHT-UP.
+
+- At a Dinner Party, I don't particularly enjoy to sit and do NOTHING.
+- To do SOMETHING, i.e., playing a game on my portable device or play with food, the game would only allow you to do such actions when the family isn't looking.  If you try to do so when they take notice, it's game over.
+
+- In a literal Party Game, I like for the game(s) within to be SHORT & SWEET and WORTH THE REWARD.
+- To make the game(s) feel SHORT & SWEET, the game(s) would focus on one straightforward goal with simple, "pick-up-and-play" control (one or two buttons minimum), 2-8 character players at all times (to enforce a friendly/competitive environment), A standard run-time of 60 seconds maximum, and goals that are easy to comprehend, yet challenging to complete.
+- To make the game(s) feel WORTH THE REWARD, for completing the game(s) successfully, you're granted extra points/items/customization features/etc. to keep the player wanting more to collect and rub in their competitor's face.
