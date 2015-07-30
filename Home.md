@@ -140,7 +140,7 @@ PUT LINKS TO FEATURE-COMPLETE BUILDS BELOW HERE
 --
 - Alex Romoff
 - http://lextheflex.itch.io/midterm-game
-- (github forthcoming ASAP)
+- https://github.com/LexTheFlex/MidtermGame
 
 --
 - Jun Ma
