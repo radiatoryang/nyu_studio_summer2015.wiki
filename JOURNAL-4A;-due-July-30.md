@@ -88,7 +88,7 @@ To me, Bubsy 3D is not a good party game. The only redeeming “party game” qu
 - Whether this is a good party game or not depends on if you consider massive online interaction a 'party'. If so, then this is the ultimate party game, a spectacle in which everyone gets to be involved. The audience are all participants, and get to enjoy the ups and downs as the game shifts with their combined will. Only the player must stay for the entire experience, individual viewers may leave at any time and the game will continue without them. The game is as fun to watch as the audience that makes it, too easygoing and it gets boring, too sadistic and it ends in a flash.
 
 --
-anny Kim
+Danny Kim
 
 Deep Dark Hole’s “Elbow Room”
 
