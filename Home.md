@@ -27,7 +27,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 # WEEK 4B
 
-### READ + JOURNAL: "What do Prototypes Prototype"
+### READ + JOURNAL: "What do Prototypes Prototype" https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-4B;-due-August-4
 
 ### PROTOTYPE something digital (in Maya or Unity)
 - this homework is less structured... YOU need to decide what homework to give yourself, and we will talk about whether you gave yourself good homework or bad homework
