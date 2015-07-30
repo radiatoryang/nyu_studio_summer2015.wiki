@@ -101,3 +101,17 @@ The background and the win state background seems to be produced procedurally. T
 Since this game is all about pressing a key, the main strategy is to get a comfortable position around the keyboard and a good view of the screen. This can be very difficult if you have more than 10 or so people. The game can handle up to 100. Having a few friends over and playing the game we were mostly jostling for position around the keyboard and bumping into each other to make things uncomfortable for the other person. 
 
 The game is a lot of fun and I can see this being a good party game. It’s also not too bad with just 2 people, but this game seems like it is better suited for a larger amount of players. It is very short which is good for party games. Very simple controls and gameplay. Something that can be fun for casual as well as hardcore gamers. It’s the type of game people an jump in and out of at any time. It’s also fun to watch. Not just the screen but the people playing the game as they uncomfortably all try to share one keyboard.  
+
+--
+
+Max Stein
+
+"Hot Date" ( https://www.youtube.com/watch?v=mpYsWBYpwEo )
+
+Hot Date is a Dating Simulator game in which you use various combinations of dialogue to flirt with a pink-toned pug.  You do so by using the arrow keys to skim through possible verbs, nouns, adjectives, etc., and click the spacebar to confirm such selections.
+
+The game appears to be procedural in how it was coded.  Like a text-based adventure, the results of your choices seem to be based entirely on the combination of words and questions you ask your date, and I assume repeating the same choices on separate playthroughs would guarantee the same results.
+
+I guess most players on their first playthrough would assume this game is not to be taken too seriously, but discerning what I saw from a few examples, the date's reactions to your choices along with the dulled-down atmosphere of a dark-teal room with a single candelabra, accompanied by what I consider to be equally boring music, would result in dissatisfied party hosts and their spectators.  That is unless said spectators want to actively screw with your head.
+
+I wouldn't know personally, but I don't see this being a center-point of many parties.  It's a silly concept taken a tad too seriously for my tastes, though I still wouldn't doubt there being an audience for Hot Date.  For a single-player experience, maybe it'd work better.  Though once again, it really does depend on the player's expectations.  In summation, "Hot Date" seems like a lukewarm reception to me.
