@@ -61,6 +61,10 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 
 --
 
+- Daniel Kimsey
+- https://github.com/longleggedone/ProcGenDemo
+- http://longleggedone.itch.io/procgendemo?secret=o4GoxeOdx3FTQ7LxTa7R6iFGU
+
 ***     
        
 # MIDTERM REQUIREMENTS:
