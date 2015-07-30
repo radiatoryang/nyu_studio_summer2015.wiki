@@ -86,3 +86,18 @@ To me, Bubsy 3D is not a good party game. The only redeeming “party game” qu
 - Whether this game is procedural or not is an interesting question. While the offline version of the game absolutely has procedural aspects to it, as it must randomly decide all the different elements of the game, the bulk of these tasks are taken over by the audience in the live version. These viewers will each have their own desires for what they wish to see, and the player has the opportunity to influence their decisions based on his or her own clearly emoted experience. So while the end result may sometimes be similar to a random one, my instinct is to say that it is not procedural. As for how hard it was to code, the primary mechanic of taking multiple user inputs and favoring the majority seems like it would be simple, but I imagine there's probably more to it than that.
 - While some players make continuous and quite vocal requests from their audience, others try not to influence the viewers choices as much . Either way the player has to deal with whatever cards are dealt to them, and so must be adaptable with their strategy to survive, or hope their audience is a benevolent one.
 - Whether this is a good party game or not depends on if you consider massive online interaction a 'party'. If so, then this is the ultimate party game, a spectacle in which everyone gets to be involved. The audience are all participants, and get to enjoy the ups and downs as the game shifts with their combined will. Only the player must stay for the entire experience, individual viewers may leave at any time and the game will continue without them. The game is as fun to watch as the audience that makes it, too easygoing and it gets boring, too sadistic and it ends in a flash.
+
+--
+anny Kim
+
+Deep Dark Hole’s “Elbow Room”
+
+https://www.youtube.com/watch?v=HWtb8lUSjzc
+
+Elbow Room is a very minimalistic party game about personal space where players duel against each other pressing one key on the keyboard. When the game counts down each player must press their key when a line passes over their key or take damage. Players are eliminated after taking three hits and the game moves faster until their are only 2 players remaining. 
+
+The background and the win state background seems to be produced procedurally. The game doesn’t seem like it was too hard to code. The game is mostly recognizing the key presses, the “hit” points and speeding up the pace as time goes on during the game. 
+
+Since this game is all about pressing a key, the main strategy is to get a comfortable position around the keyboard and a good view of the screen. This can be very difficult if you have more than 10 or so people. The game can handle up to 100. Having a few friends over and playing the game we were mostly jostling for position around the keyboard and bumping into each other to make things uncomfortable for the other person. 
+
+The game is a lot of fun and I can see this being a good party game. It’s also not too bad with just 2 people, but this game seems like it is better suited for a larger amount of players. It is very short which is good for party games. Very simple controls and gameplay. Something that can be fun for casual as well as hardcore gamers. It’s the type of game people an jump in and out of at any time. It’s also fun to watch. Not just the screen but the people playing the game as they uncomfortably all try to share one keyboard.  
