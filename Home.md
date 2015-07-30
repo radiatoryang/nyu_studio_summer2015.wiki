@@ -25,6 +25,35 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 4B
+
+### READ + JOURNAL: "What do Prototypes Prototype"
+
+### PROTOTYPE something (in Maya or Unity)
+- this homework is less structured... YOU need to decide what to work on
+- make something that fits into what your team talked about, focus on an ASPECT of a game rather than making a full-fledged game
+
+OK prototyping focuses:      
+- "can 1 player to use the keyboard, and 1 player to use the mouse, to do ____?" (design)
+- "how do I access microphone data? is it easy or hard to work with?" (technical)
+- "we're making a game about toilets... wait how do I model a toilet?" (look and feel)
+
+BAD prototyping focuses:     
+- "let's make a Mario game" (bad, too big of a task, too general, vague)
+- "I'm going to make a Unity terrain" (bad, you already know how to do this)
+- "I want to play with lists" (bad, this is purely technical, nothing to do with a design)
+
+### CONCEPTUALIZE 5 notecards (or slips of paper), each with a single word 
+- for example: "cooperative", "microphone", "angry", "chair", "milk"
+- we will use this for brainstorming activities on Tuesday... if you don't do this, you are kinda giving up control over your group project
+
+***
+link to prototype web players below here
+***
+
+         
+             
+
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
 2. in journal page: research your assigned game https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-4A;-due-July-30
