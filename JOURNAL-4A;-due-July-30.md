@@ -145,6 +145,7 @@ This is a good party game for several reasons: 1. It has short rounds, meaning m
 - Most players find this game to be intriguing, yet a bit sad, but also a very satisfying, almost meditative narrative experience. There are a number of people through blogs and comments and what-not who do not believe this is a game because you're only walking around and hearing sound clips, but many others defend it as a game that just leans more to the artistic side than the formal side.
 
 - While this is a great game, it is the opposite of a party game. This is meant to be played alone, in a quiet place ideally so you can enjoy the ambient sounds and occasional musical shifts, as well as the haunting narration. It's still a fun game to play, but unless you were playing it on a projection like some kind of movie for people, there's not much you can do with this game to involve other people. That said, I'm not sure it would be very appealing for other people to watch you play since the "interesting" parts (the narration) are separated by long distances and the player is encouraged to backtrack along secondary paths to find some of them.
+
 --
 - Alex Romoff
 - https://www.youtube.com/watch?v=kLHWAqbQvDM
