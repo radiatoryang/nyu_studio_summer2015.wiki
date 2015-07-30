@@ -72,6 +72,11 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - http://dekay.itch.io/procgendemo
 - Not working correctly. Could not finish Step 5.
 
+--
+- Sarah Doukakos
+- https://github.com/SarahChimera/nyu_summer2015/tree/master/proceduralGeneration
+- Absolutely none of this works. Couldn't complete steps 4-6.
+
 ***     
        
 # MIDTERM REQUIREMENTS:
