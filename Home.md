@@ -91,6 +91,7 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - Jun Ma
 - https://github.com/soliloquize/wk4a
 - http://jun610.com/nyu-summer/ProGenDemo.html
+- http://jun610.com/nyu-summer/ProGenDemo2.html 
 
 ***     
        
