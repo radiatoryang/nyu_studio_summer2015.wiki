@@ -65,6 +65,13 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 - https://github.com/longleggedone/ProcGenDemo
 - http://longleggedone.itch.io/procgendemo?secret=o4GoxeOdx3FTQ7LxTa7R6iFGU
 
+--
+
+- Danny Kim
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/Week4A/Week4A
+- http://dekay.itch.io/procgendemo
+- Not working correctly. Could not finish Step 5.
+
 ***     
        
 # MIDTERM REQUIREMENTS:
