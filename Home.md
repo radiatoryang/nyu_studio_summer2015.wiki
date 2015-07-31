@@ -105,7 +105,7 @@ PUT LINKS TO PROC GEN TECH DEMOS BELOW HERE
 --
 - Sarah Doukakos
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/proceduralGeneration
-- Absolutely none of this works. Couldn't complete steps 4-6.
+- http://sarahchimera.itch.io/space-proc-gen?secret=y3oL0deksDL5wv8zBUJgbxcC4M
 
 --
 - Alicia Stott
