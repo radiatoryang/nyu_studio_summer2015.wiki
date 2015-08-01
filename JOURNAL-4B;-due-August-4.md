@@ -20,3 +20,12 @@ A character controller would be somewhere in between Look and Feel and Implement
 
 --
 
+Sarah Doukakos
+
+The three types of prototypes are role, look and feel, and implementation. Role focuses on the high level function and purpose of a prototype. Look and feel focuses on the user's experience when interacting with the prototype. Implementation focuses on the technical requirements to create a prototype.
+
+The Pizza Box was a look and feel prototype that was meant to explore how a user would interact with an object in their everyday life. It was meant to test the ease of using a squared off portable computer, simulating the shape and weight of the proposed product, to see if there were any limitations to the design of the product. They found that the hard edges made the portable computer unwieldy, especially when considering the other objects the user had to carry around.
+
+A character controller would be a look and feel prototype, since you're seeing how easy it is for the user to engage with. Controllers that are too difficult to use would present a barrier to entry and understanding of the game. There are some implementation factors, and different ways of executing the core idea the game creator wants to convey, but the main focus would be on how the user feels about and interacts with the controls.
+
+--
