@@ -64,6 +64,12 @@ link to prototype web players below here
 - Working on creating random controls that change with each game session. Trying to assign them a value that is then chosen at random for each restart.
 
 --
+
+- Ryan Cavanaugh
+- http://caramount.itch.io/final-prototype?secret=m1s5qJwWmmQtElfV8EyWKb8Iaw
+- https://github.com/caramount/VehiclePrototype
+
+--
          
              
 
