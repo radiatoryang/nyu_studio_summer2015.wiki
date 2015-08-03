@@ -77,6 +77,9 @@ link to prototype web players below here
 
 --
 
+- Jillian Zhong  
+- http://jzhong.itch.io/rolling-demo?secret=ifk9RSTmWC4flJzVug04LE2Ih1w   
+- https://github.com/jirrian/GameDevFinal/tree/master/RollingDemo   
 
          
 
