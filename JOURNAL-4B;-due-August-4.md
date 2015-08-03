@@ -37,3 +37,11 @@ The four types of prototypes are as follows. Role prototypes examine what purpos
 The pizza box prototype was meant to test how an architect would interact with a portable computer, and approximated the weight and shape of the final product. It was a therefore a look and feel prototype, used to locate problem areas in their initial design for user experience. In this case, it was found that the shape was awkward for the user to carry, and a softer object might be more desirable.
 
 A character controller could be any kind of prototype, or all of them. What will the controller be for:  walking, jumping, interacting with other objects? This would be for a role prototype to explore. A look and feel prototype would be used to test the speed and 'weight' of movement, how the user inputs commands, and how the character looks when moving. And and implementation prototype would be used for experimenting with the actual scripts and systems that make the character move.
+
+--
+
+- Ryan Cavanaugh
+- The four different types of prototypes are role prototypes, look-and-feel prototypes, implementation prototypes, and integration prototypes. 
+- The pizza box was a prototype for a portable computer to be used by architects. It was both a role prototype (to see how the architect would carry it and the context it would be used in) and a look-and-feel prototype (to hypothesize a shape the computer may take)
+- A character controller prototype would likely encompass characteristics of both look-and-feel prototypes (particularly the "feel" part) and implementation prototypes. On the triangle diagram, a character controller prototype would be closest to the implementation corner because it is an example of a working system written with code.
+
