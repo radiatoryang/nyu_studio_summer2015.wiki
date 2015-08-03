@@ -71,7 +71,14 @@ link to prototype web players below here
 
 --
          
-             
+- Harry Rabinowitz
+- https://github.com/HarryRabinowitz/Week4BSSPrototype
+- http://harryrabinowitz.itch.io/week4bssprototype?secret=ylYw6XfmmX92lGbF41eYu48FP7U
+
+--
+
+
+         
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
