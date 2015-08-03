@@ -29,3 +29,11 @@ The Pizza Box was a look and feel prototype that was meant to explore how a user
 A character controller would be a look and feel prototype, since you're seeing how easy it is for the user to engage with. Controllers that are too difficult to use would present a barrier to entry and understanding of the game. There are some implementation factors, and different ways of executing the core idea the game creator wants to convey, but the main focus would be on how the user feels about and interacts with the controls.
 
 --
+
+Daniel Kimsey
+
+The four types of prototypes are as follows. Role prototypes examine what purpose the end result is intended to serve, what it does for the user. Look and feel prototypes explores how the user interfaces and interacts with the product. Implementation prototypes investigate how the systems will actually function, how they will perform their tasks. Finally, integrated prototypes are hybrids of all three previous types. 
+
+The pizza box prototype was meant to test how an architect would interact with a portable computer, and approximated the weight and shape of the final product. It was a therefore a look and feel prototype, used to locate problem areas in their initial design for user experience. In this case, it was found that the shape was awkward for the user to carry, and a softer object might be more desirable.
+
+A character controller could be any kind of prototype, or all of them. What will the controller be for:  walking, jumping, interacting with other objects? This would be for a role prototype to explore. A look and feel prototype would be used to test the speed and 'weight' of movement, how the user inputs commands, and how the character looks when moving. And and implementation prototype would be used for experimenting with the actual scripts and systems that make the character move.
