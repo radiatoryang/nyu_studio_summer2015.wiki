@@ -61,7 +61,7 @@ link to prototype web players below here
 
 - Sarah Doukakos
 - https://github.com/SarahChimera/nyu_summer2015/tree/master/FinalControlPrototype
-- Working on creating random controls that change with each game session. Trying to assign them a value that is then chosen at random for each restart.
+- http://sarahchimera.itch.io/final-prototype-v1?secret=zg0BZ4j2sGM86baZZCB1yWeytZY
 
 --
 
