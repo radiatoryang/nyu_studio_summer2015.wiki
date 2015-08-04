@@ -52,7 +52,7 @@ A character controller could be any kind of prototype, or all of them. What will
 - It could be any of the three. If the game largely depends on a unique way to control the character, then it is a role prototype. By default, any controller is an implementation prototype because it must be programmed. Finally, a character controller tests what moving the character feels like, which places it into the look and feel category as well.   
    
 --    
-- Jillian Zhong   
+Jillian Zhong   
 Three types correspond to aspects of the design of an interactive artifact: role, look and feel, and implementation. The fourth type, integration, corresponds to a combination of the other elements. Role refers to questions on how the artifact fits into the user’s life. Look and feel refers to questions on the sensory experiences of the user while using the artifact. Implementation refers to questions on how the artifact actually works.
 
 The pizza box prototype was a look and feel prototype. It was meant to inexpensively test the form of the specific use computer. The prototype allowed the designers to see how the physical form of the artifact would feel for the user.
