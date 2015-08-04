@@ -100,6 +100,11 @@ link to prototype web players below here
 - http://ailise.itch.io/animation-prototype
 --
 
+--
+- Will Zhou
+- http://plusfuture.itch.io/gds-final-prototype-1?secret=eAUKBCsLtMC33YqExqidiEncRI
+- https://github.com/plusfuture/GDS-Final
+
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
