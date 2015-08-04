@@ -98,7 +98,6 @@ link to prototype web players below here
 - Alicia Stott
 - https://github.com/ailise/animationprototype/tree/master/AnimationPrototype
 - http://ailise.itch.io/animation-prototype
---
 
 --
 - Will Zhou
