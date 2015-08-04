@@ -45,3 +45,8 @@ A character controller could be any kind of prototype, or all of them. What will
 - The pizza box was a prototype for a portable computer to be used by architects. It was both a role prototype (to see how the architect would carry it and the context it would be used in) and a look-and-feel prototype (to hypothesize a shape the computer may take)
 - A character controller prototype would likely encompass characteristics of both look-and-feel prototypes (particularly the "feel" part) and implementation prototypes. On the triangle diagram, a character controller prototype would be closest to the implementation corner because it is an example of a working system written with code.
 
+--
+- Will Zhou
+- The 4 different types of prototypes are role, look and feel, implementation, and the balanced one (integration).
+- The pizza box prototyped a computer meant to be used by architects out in the field. It was a role/look and feel prototype, because it tested how the architect would carry such a computer and its context (role), but also how large, how heavy, and what shape the computer should be (look and feel).
+- It could be any of the three. If the game largely depends on a unique way to control the character, then it is a role prototype. By default, any controller is an implementation prototype because it must be programmed. Finally, a character controller tests what moving the character feels like, which places it into the look and feel category as well.
