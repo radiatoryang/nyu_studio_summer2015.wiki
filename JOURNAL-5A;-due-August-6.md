@@ -1,5 +1,4 @@
-# first, google The Witness and watch a video / or read a preview of it
-
+# first, google The Witness and watch a video / or read a preview of this game
 # next, read Working on the Witness pt. 7 by Casey Muratori http://mollyrocket.com/casey/stream_0015.html
 
 - Why does Muratori call it "The Nebraska Problem"?
