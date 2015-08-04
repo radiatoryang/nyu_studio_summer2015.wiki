@@ -87,6 +87,14 @@ link to prototype web players below here
 - https://github.com/IamDannyKim/NYUDevStudio/tree/master/FinalPrototype/Final_Prototype
 - http://dekay.itch.io/finalprototype
          
+--
+
+- Daniel Kimsey
+- https://github.com/longleggedone/FinalProjectProcGenPrototype
+- http://longleggedone.itch.io/finalprojectprocgenprototype?secret=qOthDmnm2JvzCyhemA4sa78kg
+
+--
+
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
