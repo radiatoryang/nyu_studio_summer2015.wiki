@@ -59,3 +59,14 @@ The pizza box prototype was a look and feel prototype. It was meant to inexpensi
 
 A character controller could be a look and feel prototype and an implementation prototype. The prototype would explore the feel of movement for the player as well as show that the intended design is technically feasible.   
 
+--
+Danny Kim
+
+The four different types of prototypes are role, look and feel, implementation and integration. Role questions the function the prototype serves in the user’s life. Look and feel questions the user’s sensory experience while using the artifact. Implementation is how it actually works or functions. Integration is the balance between all three.
+
+The Pizza-box prototype functioned as a look and feel and to a slight degree role prototype. This prototype was used to test the design of a portable computer that needed to be easily transportable to one work site to the next. The students wanted to figure out what physical form would be best for the user.
+
+A character controller in Unity would most likely comprise of all prototypes depending on how the player is controlling the character and in what context. Role would comprise of what the character doing? Look and feel would study how the character moves and what physical controls are used. Implementation in how it is implemented in code.
+
+
+
