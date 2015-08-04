@@ -95,6 +95,11 @@ link to prototype web players below here
 
 --
 
+- Alicia Stott
+- https://github.com/ailise/animationprototype/tree/master/AnimationPrototype
+- http://ailise.itch.io/animation-prototype
+--
+
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
