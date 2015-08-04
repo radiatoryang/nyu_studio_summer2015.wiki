@@ -105,6 +105,10 @@ link to prototype web players below here
 - http://plusfuture.itch.io/gds-final-prototype-1?secret=eAUKBCsLtMC33YqExqidiEncRI
 - https://github.com/plusfuture/GDS-Final
 
+-- 
+- Jun
+- http://jun610.com/nyu-summer/cubeRotDemo.html
+
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
 1. complete and tune your procedural world generator (see Lab handout from Tuesday)
