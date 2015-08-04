@@ -81,6 +81,11 @@ link to prototype web players below here
 - http://jzhong.itch.io/rolling-demo?secret=ifk9RSTmWC4flJzVug04LE2Ih1w   
 - https://github.com/jirrian/GameDevFinal/tree/master/RollingDemo   
 
+--
+
+- Danny Kim
+- https://github.com/IamDannyKim/NYUDevStudio/tree/master/FinalPrototype/Final_Prototype
+- http://dekay.itch.io/finalprototype
          
 
 # WEEK 4A: PROC GEN TECH DEMO + BRAINSTORM / RESEARCH FOR FINAL
