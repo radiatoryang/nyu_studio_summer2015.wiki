@@ -25,6 +25,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 5A
+
+### READ + JOURNAL: "Making the Witness, Part 7" https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-5A;-due-August-6
+
+### DEVELOP: work on your assigned tasks for your group's final project; try to get as much done as possible by Thursday, and we'll discuss our progress and common problems everyone is having... you don't have to turn in a web player this week.
+
 # WEEK 4B
 
 ### READ + JOURNAL: "What do Prototypes Prototype" https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-4B;-due-August-4
