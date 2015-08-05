@@ -34,4 +34,10 @@ Muratori calls it the Nebraska Problem because the grass reminded him of the cor
 He's definitely a programmer, potentially either a tools programmer or engine programmer. He spent time searching for a way to create something random, but he realized that there are limits to "random" output since they always end up creating a visible pattern that the eye can catch. He eventually created a system of overlapping circles to create an appearance he thought looked more irregular and less like a repeated gap that a player could easily find. He probably did spend more time than needed, similar to the part of the door problem where the player doesn't even notice the door in the game. It might not be something the player notices, but had there been a regular gap, they definitely would have been reminded of the limitations of a game world to create a space that doesn't look created by someone.
 
 --
+- Ryan Cavanaugh
+- Muratori calls his problem "The Nebraska Problem" because the spaces between grass that appear at certain angles are reminiscent of the spaces that appear between corn rows in Nebraska when they're viewed from certain angles.
+- Muratori's AAA job title would likely be Gameplay Programmer. Although the code written to generate his grass pattern isn't an essential part of the gameplay, it's part of how the world is created.
+- Muratori's final implementation was staggered concentric intersection. The key was generating curved lines of grass instead of a random generator. Concentric intersection means placing grass allong point where concentric rings of two large circles intersect. To avoid the obvious curved pattern this produced, Muratori staggered every third concentric circle ring. This means plotting grass along smaller, staggered rings which are harder to notice.
+- He spent too much time on this problem in my opinion. He should have shared his problem with more people, someone could have told him to use curved lines before he spent all that time writing new algorithms.
 
+--
