@@ -44,7 +44,7 @@ He's definitely a programmer, potentially either a tools programmer or engine pr
 
 - Alicia Stott
 
-- He calls it the Nebraska problem because of his experience driving through Nebraska and seeing the corn fields along the highway. He observed how for the most part the fields seemed so dense there were no gaps present, but seen at the right angle it is obvious this is not the case. He compared this reality with the issues he was facing regarding the density of the grass assets he was working on an algorithm for. 
+He calls it the Nebraska problem because of his experience driving through Nebraska and seeing the corn fields along the highway. He observed how for the most part the fields seemed so dense there were no gaps present, but seen at the right angle it is obvious this is not the case. He compared this reality with the issues he was facing regarding the density of the grass assets he was working on an algorithm for. 
 
 I think his title would be something along the lines of an engine developer as he’s creating algorithms for the assets’ behavior, not generating the assets himself as an artist or modeler would. 
 
