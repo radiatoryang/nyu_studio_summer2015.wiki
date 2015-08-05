@@ -41,3 +41,15 @@ He's definitely a programmer, potentially either a tools programmer or engine pr
 - He spent too much time on this problem in my opinion. He should have shared his problem with more people, someone could have told him to use curved lines before he spent all that time writing new algorithms.
 
 --
+
+- Alicia Stott
+
+- He calls it the Nebraska problem because of his experience driving through Nebraska and seeing the corn fields along the highway. He observed how for the most part the fields seemed so dense there were no gaps present, but seen at the right angle it is obvious this is not the case. He compared this reality with the issues he was facing regarding the density of the grass assets he was working on an algorithm for. 
+
+I think his title would be something along the lines of an engine developer as he’s creating algorithms for the assets’ behavior, not generating the assets himself as an artist or modeler would. 
+
+He uses a concentric circle method in the end in order to give the illusion of more random gaps so it wasn’t as obvious they were there so often and in a recognizable pattern.
+
+I believe he spent too much time on this, especially since he’s working on a game that’s been in development for almost 6 years. The gaps in the grass don’t look all that bad, in fact the picture showing the super dense grass looks strange to me.
+
+--
