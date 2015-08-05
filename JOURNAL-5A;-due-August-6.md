@@ -25,3 +25,11 @@ Muratori calls it “The Nebraska Problem” because the visual gaps in between 
 Muratori seems to be an engine programmer as he works on algorithms for optimization.   
 He ended up using a concentric intersection pattern with staggered rings so that there were minimal gaps and a more irregular appearance.   
 Muratori spent more time on this problem than necessary as it was not even put into the game. Also he states that the new pattern, while impressive, is probably not necessary to implement in games.   
+
+--
+- Sarah Doukakos
+Muratori calls it the Nebraska Problem because the grass reminded him of the corn in Nebraska: seemingly planted in a way that the eye can't see a pattern, but at the right angle you can see the rows of the corn and the gaps between them, and realize it's artificial.
+He's definitely a programmer, potentially either a tools programmer or engine programmer. He spent time searching for a way to create something random, but he realized that there are limits to "random" output since they always end up creating a visible pattern that the eye can catch. He eventually created a system of overlapping circles to create an appearance he thought looked more irregular and less like a repeated gap that a player could easily find. He probably did spend more time than needed, similar to the part of the door problem where the player doesn't even notice the door in the game. It might not be something the player notices, but had there been a regular gap, they definitely would have been reminded of the limitations of a game world to create a space that doesn't look created by someone.
+
+--
+
