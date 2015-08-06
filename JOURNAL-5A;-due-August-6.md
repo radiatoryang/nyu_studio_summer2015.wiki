@@ -53,3 +53,15 @@ He uses a concentric circle method in the end in order to give the illusion of m
 I believe he spent too much time on this, especially since he’s working on a game that’s been in development for almost 6 years. The gaps in the grass don’t look all that bad, in fact the picture showing the super dense grass looks strange to me.
 
 --
+- Harry Rabinowitz
+
+He calls it The Nebraska Problem because, similar to rows of corn in Nebraska fields, the grass in The Witness had numerous patches when viewed from certain angles. This is similar to viewing a cornfield from the side.
+
+Muratori is likely a Core Engine Programmer, unless he is also working with the tools used to place the grass, in which case he would also be a Tools Programmer.
+
+In the end, Muratori used a staggered concentric intersection implementation. He reached this conclusion by figuring out that, to create a minimal, dense patch of grass, a random method was not actually the best method. Since the grass is always on a plane, he took two axis with different curvatures and built along points where they intersected. Then he staggered those intersection by changing the radii of intersecting circles. The solution created a dense patch of grass with minimal amounts of actual grass points and no visible rows from any viewing angle.
+
+I wouldn’t say he spent too much or “the right amount of time” on this problem. “The right amount of time” seems subjective. Personally, I think The Nebraska Problem was one worth the time Muratori spent on it, considering the abundance (and beauty) of the grass featured in The Witness. Especially for an atmospheric game like this, making sure your environments are both appealing and optimized is very important.
+
+--
+
