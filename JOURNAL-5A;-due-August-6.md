@@ -65,3 +65,12 @@ I wouldn’t say he spent too much or “the right amount of time” on this pro
 
 --
 
+Danny Kim
+
+Muratori call it the “Nebraska Problem” problem due to how his grass pattern looked similar to how rows of corn are grown in Nebraska. If you look at the corn crops at certain angles you can see gaps and this was the same issue he was having with his grass algorithm. 
+
+Muratori seems to be a Core Engine Programmer as he is trying to create realistic looking grass through code without taxing the players graphics card so it can focus on other parts of the game to render.
+
+Muratori used a staggered concentric intersection. Figuring out through trial and error that randomness wasn’t the optimal solution to create a patch of grass that doesn’t have gaps.
+
+The amount of work spent on this may seem pointless, but it seems he learned a lot from the experience and probably helped him look outside the box and solve other troubling algorithm issues in the game. 
