@@ -74,3 +74,9 @@ Muratori seems to be a Core Engine Programmer as he is trying to create realisti
 Muratori used a staggered concentric intersection. Figuring out through trial and error that randomness wasn’t the optimal solution to create a patch of grass that doesn’t have gaps.
 
 The amount of work spent on this may seem pointless, but it seems he learned a lot from the experience and probably helped him look outside the box and solve other troubling algorithm issues in the game. 
+
+--
+
+-Daniel Kimsey
+
+Muratori refers to the issue as "The Nebraska Problem" because his attempts to place grass efficiently resulted in linear gaps when viewed from a certain angle, similar to the corn fields he had previously seen in Nebraska. I would categorize Muratori either as an environment artist, based on his subject matter of something like vegetation and its appearance, or a systems programmer, due to his focus on optimizing performance for asset placement. Muratori's final solution to the problem was to use a staggered concentric intersection pattern,  abandoning noise entirely in favor of a solution that, while appearing random from the player's perspective, was neither random nor as taxing on the system as his previous attempts. If he is being truthful about how much he learned from the experience, then the value of this new knowledge must be weighed against the other tasks he could have performed using that time. If working on this problem gave him insights that allow him to perform better in the future, then I would say the time was well spent. 
