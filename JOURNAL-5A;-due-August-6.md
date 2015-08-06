@@ -80,3 +80,12 @@ The amount of work spent on this may seem pointless, but it seems he learned a l
 -Daniel Kimsey
 
 Muratori refers to the issue as "The Nebraska Problem" because his attempts to place grass efficiently resulted in linear gaps when viewed from a certain angle, similar to the corn fields he had previously seen in Nebraska. I would categorize Muratori either as an environment artist, based on his subject matter of something like vegetation and its appearance, or a systems programmer, due to his focus on optimizing performance for asset placement. Muratori's final solution to the problem was to use a staggered concentric intersection pattern,  abandoning noise entirely in favor of a solution that, while appearing random from the player's perspective, was neither random nor as taxing on the system as his previous attempts. If he is being truthful about how much he learned from the experience, then the value of this new knowledge must be weighed against the other tasks he could have performed using that time. If working on this problem gave him insights that allow him to perform better in the future, then I would say the time was well spent. 
+
+--
+- Alex Romoff
+
+Muratori calls his problem the ‘Nebraska Problem’ because much like rows of corn in Nebraska, his blue noise generated grass had too many perfect rows instead of looking naturally dispersed. 
+Muratori seems to be a Core Engine Programmer because in the article he admits that he himself did not write the original code but that he is trying to a find a way to make it use less graphics horsepower.
+Muratori uses a staggered concentric intersection pattern in order to fix the problem. Instead of now being generated randomly and creating weird gaps and lines, the pattern is now set to generate on a curve in order to look fuller while using less grass.
+I don’t think Muratori spent too much time on this problem. With hindsight it’s easy to say the solution was obvious and shouldn’t have taken so long but when you’re developing something you want it to be perfect and in the end he was able to make an improvement so I would say that it was worth it.
+
