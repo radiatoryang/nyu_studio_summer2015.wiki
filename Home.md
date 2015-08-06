@@ -25,6 +25,17 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 5B
+
+### JOURNAL: https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-5B;-due-August-11
+
+### DEVELOP: bring a integrated *PLAYABLE* prototype to playtest on Tuesday
+
+### PUT LINKS TO YOUR FINAL PROJECT GITHUB REPO BELOW!!!
+
+   
+      
+
 # WEEK 5A
 
 ### READ + JOURNAL: "Making the Witness, Part 7" https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-5A;-due-August-6
