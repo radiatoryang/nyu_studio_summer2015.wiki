@@ -10,6 +10,17 @@ d) is this good game art, or bad game art? what do the other replies think?
 ***
 add your response below      
 ***     
+
+--
+
+- Pedro Mont
+
+http://www.polycount.com/forum/showthread.php?t=151159
+Kanga is making a slanky bad-ass female cartoon main character for a 3D game or movie.  The art he uses is cartoony characteristics, with a certain Gorillaz vibe to it.  The accessories (stitched up teddy bears, bunny ears, bad ass boots) make the character look sweet and bad-ass at the same time.  Some 3D jargon used that I didn’t understand was: “retopologize” and “making the cards”; the former I assume it is derived from topology and the latter might be a 3D process.
+
+I really like the evolution of the character through the thread and believe the final product is a good game art.  I can see the cartoony character being a hero in a 3D game.  Most of the comments are constructive, so you can see Kanga adopt suggestions and turn the cartoony character into a fully-fledged animated character.
+
+--
           
           
            
