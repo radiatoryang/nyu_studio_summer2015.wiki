@@ -42,4 +42,12 @@ The Wanderer’s Bike is definitely good game art. Most of the comments Riot rec
 
 --      
 
-         
+Jillian Zhong   
+http://www.polycount.com/forum/showthread.php?t=149920   
+ms_green made a creepy looking lady modeled off of a 1930s housewife that could be used in a horror game to scare a player. The style is realistic but exaggerated, with textures and details aiming to be realistic but over the top proportions to make the model more disgusting or creepy. The creator began basing the model on Marjorie Dursley from Harry Potter but moved to a horror concept.
+
+A word that I didn’t understand is “polypainting”, which seems to be a process that lets you paint on a model before assigning a texture map.
+
+I think this is good game art because it is creative and memorable. Although it isn’t uncommon to see creepy-stylized 30s-50s housewives, this model still provokes a reaction of horror. Most of the feedback was positive and noted how the model was disgusting to look at.
+   
+--
