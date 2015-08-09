@@ -27,6 +27,19 @@ I really like the evolution of the character through the thread and believe the 
 - Mateus is making a female knight inspired by concept art he's using as reference. In a game this would likely be a playable character or an NPC. The look of the character is drawn directly from concept art, which has an exaggerated medieval style to it. The phrase I saw was "re-topo," which means to change the top layer of a model without changing much of the shape of the original model.
 
 - I don't think it's good game art. There's something strange about these other comments, where they're suggesting the original model should be slimmer, and what proportions look right. I thinks scenarios like this are the reason so many female character models end up looking the same, which makes one like this seem indistinguishable from so many others. There's a conformity to it, which adheres less to reality and more to an ideal that these modelers have in mind.
-          
-        
-           
+
+--
+- Harry Rabinowitz
+- Wanderer's Bike, http://www.polycount.com/forum/showthread.php?t=151522
+
+The creator, Riot, is making a Harley Davidson motorcycle, likely used by the main (or a major) character in a game or 3D environment.
+
+The bike itself appears very realistic. It is clearly traveled, as seen by the dust, wear, and personal belongings tied to the seat. It could fit right in a game like Fallout with a little more wear and tear. The personal belongings (especially the skateboard) imply a young owner, someone who could fit into a game like Life is Strange (which has a completely different art style than this piece, but still).
+
+User tulkas09 said, “some small detail and realistic joints are going to improve the hp and would be great for the normals.” Seeing some of the other comments, I believe HP is an acronym for a specific part of a motorcycle. However, “normals”, a term I have heard before but still don’t understand, once again, eludes me.
+
+The Wanderer’s Bike is definitely good game art. Most of the comments Riot received were about including finer detail in the bike itself, details which would fill up the relatively smooth and empty surfaces. The end result is a realistic, detailed Harley Davidson bike that has ample character compared to other game vehicles.
+
+--      
+
+         
