@@ -21,6 +21,12 @@ Kanga is making a slanky bad-ass female cartoon main character for a 3D game or 
 I really like the evolution of the character through the thread and believe the final product is a good game art.  I can see the cartoony character being a hero in a 3D game.  Most of the comments are constructive, so you can see Kanga adopt suggestions and turn the cartoony character into a fully-fledged animated character.
 
 --
+
+- Sarah Doukakos
+- http://www.polycount.com/forum/showthread.php?t=153075
+- Mateus is making a female knight inspired by concept art he's using as reference. In a game this would likely be a playable character or an NPC. The look of the character is drawn directly from concept art, which has an exaggerated medieval style to it. The phrase I saw was "re-topo," which means to change the top layer of a model without changing much of the shape of the original model.
+
+- I don't think it's good game art. There's something strange about these other comments, where they're suggesting the original model should be slimmer, and what proportions look right. I thinks scenarios like this are the reason so many female character models end up looking the same, which makes one like this seem indistinguishable from so many others. There's a conformity to it, which adheres less to reality and more to an ideal that these modelers have in mind.
           
-          
+        
            
