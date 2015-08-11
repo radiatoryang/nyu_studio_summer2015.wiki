@@ -36,8 +36,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 --
 -Danny Kim, Daniel Kimsey, Pedro Mont, Max Stein
 - https://github.com/longleggedone/DevStudio-Final-Project-Master
+
 --
-      
+- Ryan Cavanaugh, Sara Doukakos, Jun Ma, and Will Zhou
+- https://github.com/caramount/PartyGame
+
+--  
 
 # WEEK 5A
 
