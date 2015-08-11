@@ -63,3 +63,16 @@ They are making a 3D model based on the Mephisto boss from Diablo 2. It's purpos
 The visual style is detailed but some aspects are obviously overdone (seem cel-shaded), reminiscent of Borderlands 2 and Skyrim put together. I wouldn't be surprised to see a character like this in Diablo, Bayonetta, or Devil May Cry. It's not scary enough to be in horror games, and doesn't seem to fit into RPGs either. 
 I'm going to choose the term "bake." I'm guessing it's similar to baking in game engines: "baking" is a process where the 3d modeling program processes the model and applies permanent shadows/light onto the model based on its curvature, so that it looks like there's lighting.
 I think this is good game art because it is detailed, visually striking, and unique for 3D games. This hasn't been used in anything but Diablo so it has wide-reaching application. Other replies agree that this is good game art.     
+
+--
+Danny Kim
+
+http://www.polycount.com/forum/showthread.php?t=154637
+
+Tor Frick aka Snefer on polycount made a Rocket Mech in Modo for a game or animation. The Rocket Mech could be used by the player or maybe a unit in an RTS. 
+
+The style is something you would see in a futuristic war/combat situation or an apocalyptic world. It resembles something you might see in MechWarrior, Starcraft maybe even Fallout or one of the futuristic FPS’s. 
+
+One reply asked what was used to texture/render the model. “Do you use projection mapping or also UVW” I’m not quite sure what it means. Projection mapping is probably an easier way to make something look more realistic? UVW I’m not really sure about. 
+
+The model would be exellent game art. Most of the comments were positive. Looking at the wireframe it seems like it has very high poly counts. Snefer even admitted to it in the thread. Though he says it may run in realtime, I think having multiple models with other things going on would probably bring even very good machines down to their knees. However, the model does look incredibly awesome and I would love to play any game with this model in it.
