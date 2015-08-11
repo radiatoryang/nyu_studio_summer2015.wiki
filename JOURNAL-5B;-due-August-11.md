@@ -84,3 +84,7 @@ The model would be exellent game art. Most of the comments were positive. Lookin
 - The hammer is reminiscent medieval high fantasy such as Skyrim (and of course WoW). This could be in the hand of a dwarf in Lord of the Rings or a giant in Game of Thrones.
 - One commenter suggests the artist model the leather grip because it will "look better in the bake". I don't know what "bake" means but I'm guessing it's rendering for the game or maybe coloring it.
 - None of the commenters give any feedback with regard to the quality of the art. I think it's ok. It's the kind of weapon everyone has seen before so it's not particularly interesting.
+--
+- Alex Romoff
+-http://www.polycount.com/forum/showthread.php?s=7d7e719de59ed56ec68fe6ca9259cbd1&t=154637
+Artist Snefer created a giant rocket mech. Depending on the game it could be controlled by the protagonist if it is a robot fighting game, or it could be like a basic enemy in an action/shooter game. I would describe the art style as a sort of realistic sci-fi. Obviously robots like this don’t exist and are just science fiction but at the same time the artist has included an incredible amount of lifelike detail. “Kitbashing”. In the context it was used I believe it means reusing or recycling pieces of a model you’ve already made for another model. I think it’s good art. Everyone in the thread seems to be blown away by how lifelike and detailed it is.
