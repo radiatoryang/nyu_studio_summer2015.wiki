@@ -42,6 +42,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - https://github.com/caramount/PartyGame
 
 --  
+- Alicia Stott, Jillian Zhong, Alex Romoff, and Harry Rabinowitz
+- https://github.com/ailise/ProjectStudioFinal
+
+--
 
 # WEEK 5A
 
