@@ -89,3 +89,8 @@ Muratori seems to be a Core Engine Programmer because in the article he admits t
 Muratori uses a staggered concentric intersection pattern in order to fix the problem. Instead of now being generated randomly and creating weird gaps and lines, the pattern is now set to generate on a curve in order to look fuller while using less grass.
 I don’t think Muratori spent too much time on this problem. With hindsight it’s easy to say the solution was obvious and shouldn’t have taken so long but when you’re developing something you want it to be perfect and in the end he was able to make an improvement so I would say that it was worth it.
 
+--
+- Will Zhou
+He calls it the Nebraska problem because blue noise-generated grass creates patterns that look like corn fields in Nebraska (evenly spaced rows, creating empty lines). Muratori is an engine programmer, or perhaps a systems programmer. He is looking for ways to optimize code that generates grass, which fit these job titles.
+In the end, Muratori chose to use a non-random implementation by creating staggered concentric grass. By using a staggered concentric pattern, he avoids having to generate a field at random and thus has finer control over the issue he wants to solve. Furthermore, the concentric method solves his problem while using less nodes (and therefore less GPU/CPU cycles) than the blue noise implementation.
+Muratori didn't spend too much time on this problem. His job was to implement grass, and he did it in an innovative, resource-saving way. His solution is notably better than a blue noise solution, and he didn't (at least according to this one post) miss any deadlines because of it. So long as he is meeting his temporal obligations we can't say that he spent too much time on it.
