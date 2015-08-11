@@ -25,6 +25,21 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### 
 
+# WEEK 6A homework
+- JOURNAL: canceled, so you can focus on your project
+- DEVELOP: a presentable and playable final prototype, we'll have guest critics on Thursday
+- (OPTIONAL): bring a school-appropriate snack or beverage to share with the class
+
+# FINAL DELIVERABLE due 8/18 (Tuesday of next week)
+- you MUST have a public webpage on itch.io with the following: (a) 1 paragraph description and names of group members (nicknames are ok), (b) 3 screenshots, (c) Webplayer and Windows + OSX standalone builds (put standalones in a .ZIP file)
+- you MUST complete Journal 6B, which is project documentation of your code/design/asset task(s), remember that you're supposed to do at least one of each type; also, let me know if you want me to e-mail you personal feedback or not
+
+***
+POST LINK TO ITCH.IO WEB PAGE BELOW HERE
+***
+        
+      
+                    
 # WEEK 5B
 
 ### JOURNAL: https://github.com/radiatoryang/nyu_studio_summer2015/wiki/JOURNAL-5B;-due-August-11
