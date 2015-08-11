@@ -88,3 +88,18 @@ The model would be exellent game art. Most of the comments were positive. Lookin
 - Alex Romoff
 -http://www.polycount.com/forum/showthread.php?s=7d7e719de59ed56ec68fe6ca9259cbd1&t=154637
 Artist Snefer created a giant rocket mech. Depending on the game it could be controlled by the protagonist if it is a robot fighting game, or it could be like a basic enemy in an action/shooter game. I would describe the art style as a sort of realistic sci-fi. Obviously robots like this don’t exist and are just science fiction but at the same time the artist has included an incredible amount of lifelike detail. “Kitbashing”. In the context it was used I believe it means reusing or recycling pieces of a model you’ve already made for another model. I think it’s good art. Everyone in the thread seems to be blown away by how lifelike and detailed it is.
+
+-- 
+
+- Alicia Stott
+- http://www.polycount.com/forum/showthread.php?s=8a2ca371be2beb55f8a2cff3f1f00095&t=156026 
+
+The model in this thread is called a ‘Viking Pub’ and it’s a small building designed to look like it was made from an old Viking boat or styled like one. I believe it’s use would be some kind of location the player can enter in since it looks too purposeful to just be a set piece.
+
+The art has a medieval feel to it since it’s themed from viking culture, but it’s rounded off style gives it this more whimsical look that would be found in a fantasy setting like World of Warcraft; rather than a more “realistic” fantasy like Baulder’s Gate. 
+
+“Right now it's just normals that I sculpted from zbrush off my models and some retopo’s.” I can understand this sentence just fine despite the jargon, but the word ‘retopo’s’ has me stumped. I guess it’s something like a model that can be sculpted given the context, so maybe they mean something to do with the edges. 
+
+I think this is very good game art. It would fit right into any semi-realistic fantasy game. The other replies were really impressed with the model as well and were instead more interested in learning what textures the artist was going to use.
+
+--
