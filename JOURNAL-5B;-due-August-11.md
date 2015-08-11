@@ -103,3 +103,14 @@ The art has a medieval feel to it since it’s themed from viking culture, but i
 I think this is very good game art. It would fit right into any semi-realistic fantasy game. The other replies were really impressed with the model as well and were instead more interested in learning what textures the artist was going to use.
 
 --
+
+- Jun Ma
+- http://www.polycount.com/forum/showthread.php?t=155846
+- The models are real-life agricultural / housework/ garden work tools.
+They could be use as melee fighting tools or decorations in such environment 
+
+They are realistic. they looks similar to the fighting tools in L4D2.
+I understand most part of the thread and problems they discussed. Couple words I didn’t familiar with are the maps of “Albedo”, “Mentalness” and “roughness”. As I know there are maps using a lot as “default”/“color”, seems like the Albedo is exact this kind of map. For genteelness and roughness, my guess is they are using as specular map and displacement map or something similar to show the reflections and dirt. 
+ps. I found that new Unity is using “Albedo” as well, maybe that’s why people are changing ways to call them.
+
+I think they are good for realistic “zombie fighting” or some very violent games. Because they are basically very “violent” kind, full of dirty and dangerous feelings like a man doesn’t shave for years. However, this kind is very usual in commercial FPS games which is not innovate at all. On the other hand, maybe that’s why it is possible for the author to sell them on markets. 
