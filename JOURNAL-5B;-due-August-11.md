@@ -76,3 +76,11 @@ The style is something you would see in a futuristic war/combat situation or an 
 One reply asked what was used to texture/render the model. “Do you use projection mapping or also UVW” I’m not quite sure what it means. Projection mapping is probably an easier way to make something look more realistic? UVW I’m not really sure about. 
 
 The model would be exellent game art. Most of the comments were positive. Looking at the wireframe it seems like it has very high poly counts. Snefer even admitted to it in the thread. Though he says it may run in realtime, I think having multiple models with other things going on would probably bring even very good machines down to their knees. However, the model does look incredibly awesome and I would love to play any game with this model in it.
+
+--
+- Ryan Cavanaugh
+- http://www.polycount.com/forum/showthread.php?t=155029
+- The artist is remaking the Doomhammer from World of Warcraft.
+- The hammer is reminiscent medieval high fantasy such as Skyrim (and of course WoW). This could be in the hand of a dwarf in Lord of the Rings or a giant in Game of Thrones.
+- One commenter suggests the artist model the leather grip because it will "look better in the bake". I don't know what "bake" means but I'm guessing it's rendering for the game or maybe coloring it.
+- None of the commenters give any feedback with regard to the quality of the art. I think it's ok. It's the kind of weapon everyone has seen before so it's not particularly interesting.
