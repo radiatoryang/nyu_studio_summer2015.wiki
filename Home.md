@@ -33,7 +33,10 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 ### PUT LINKS TO YOUR FINAL PROJECT GITHUB REPO BELOW!!!
 
-   
+--
+-Danny Kim, Daniel Kimsey, Pedro Mont, Max Stein
+- https://github.com/longleggedone/DevStudio-Final-Project-Master
+--
       
 
 # WEEK 5A
