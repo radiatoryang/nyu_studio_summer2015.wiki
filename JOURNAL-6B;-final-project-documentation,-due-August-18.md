@@ -8,4 +8,11 @@
 add your response below
 ***
 
-    
+--
+
+- Pedro Mont
+- Coding: Wall appear / disappear script; End game script; Scoring script
+- Design:  First pass at tweaking ball bounciness; Tweaking hippo chomp speed
+- Assets:  Funnel for volcano model (not used); Separated the base volcano to include bounciness physics on walls and not floor
+
+--
