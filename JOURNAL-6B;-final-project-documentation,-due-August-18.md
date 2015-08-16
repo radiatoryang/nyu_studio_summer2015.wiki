@@ -16,3 +16,10 @@ add your response below
 - Assets:  Funnel for volcano model (not used); Separated the base volcano to include bounciness physics on walls and not floor
 
 --
+
+- Ryan Cavanaugh
+- Coding: Coded the character control and collisions which cause characters to freeze, contributed to terrain control code.
+- Design: Did most of level design (placing obstacles, built jumps). Created teamwork control concept which was eventually dropped. 
+- Asset: Modeled one of the snowmen, matched the rest of the low polygon art style. Instantiated spheres and planes in Unity for background.
+
+--
