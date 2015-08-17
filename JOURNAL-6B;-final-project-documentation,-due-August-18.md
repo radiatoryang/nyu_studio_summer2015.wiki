@@ -31,3 +31,7 @@ add your response below
 
 --
 
+-Daniel Kimsey
+- Coding: Created script for the proc-gen wall spawning (allowed for random placement of equal numbers of walls for each player), game-start script (requiring multiple player inputs to begin), hippo chomping action, board rotation; Added functionality to others' scripts, such as implementing triggered sounds, adding variant point scoring for moneyballs using tags; Power-coded with Danny to create ball spawning script
+- Design: General game concepts (point balls rolling down slope of volcano, players toggling walls on and off to help themselves or hinder opponents, rotating game board); Level design (wall positions, size, and number, adjusting ball spawn positions, adjusting gameplay speed through gravity and rotation rate) 
+- Asset: Created volcano model, also modeled original version of circular base and outer wall
