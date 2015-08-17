@@ -37,6 +37,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 POST LINK TO ITCH.IO WEB PAGE BELOW HERE
 ***
+
+--
+- Hungry Happy Hippos
+- Danny Kim, Daniel Kimsey, Pedro Mont, Max Stein
+- http://longleggedone.itch.io/hungry-happy-hippos
+--
         
       
                     
