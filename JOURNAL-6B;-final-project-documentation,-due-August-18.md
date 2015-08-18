@@ -42,3 +42,12 @@ Danny Kim
 - Coding: Worked on the ball spawner script with Daniel Kimsey that spawned a certain amount of balls and stopped. Game over state that shakes camera and then volcano explodes.
 - Design: General game concept, GUI design, particle system for volcano fire effect. Volcano Explosion with particle system. 
 - Assets: Created initial assets in Maya for the Hippo model and Volcano. Found all sounds for game. 
+
+--
+
+Jillian Zhong   
+- Coding: Wrote ball control and item/player pickup functionality, mine triggering item drop and explosion functionality, map generation, and integrated sound for rolling and picking up objects.
+- Design: Worked on balancing amount/types of objects generated on map, frequency of mine pickups appearing, and size of ball needed to pick up objects/players.
+- Assets: Created floor tile, found background music.
+
+-- 
