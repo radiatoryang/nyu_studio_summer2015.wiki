@@ -45,6 +45,12 @@ POST LINK TO ITCH.IO WEB PAGE BELOW HERE
 - http://longleggedone.itch.io/hungry-happy-hippos
 
 --
+
+- High Roller
+- Jillian Zhong, Alicia Stott, Harry Rabinowitz, Alex Romoff
+- http://harryrabinowitz.itch.io/high-roller
+
+--
         
       
                     
