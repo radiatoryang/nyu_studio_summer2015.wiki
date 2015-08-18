@@ -56,3 +56,10 @@ Sarah Doukakos
 - Coding: Script to change the scene from main menu to the main level
 - Design: General Game concept, advised on level design, reworked areas of the level, created the main the main menu
 - Assets: Created player characters and vehicles for the game, created decor assets, music, fonts, lighting, and particle effects on main menu
+
+--
+
+Alex Romoff
+- Coding: Spider/little human movement script
+- Design: General game concept, tweaked movement script
+- Assets: Humans, spiders, bushes, flowers, hydrants
