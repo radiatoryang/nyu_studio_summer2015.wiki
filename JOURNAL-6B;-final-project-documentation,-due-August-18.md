@@ -27,7 +27,7 @@ add your response below
 - Harry Rabinowitz
 - Coding: Created the controls for Runners one and two as well as the ball player. Coded the mine pickups, their decay rate, and placing them as the players.
 - Design: Worked mostly on game balance, making sure the speeds of all the competing players created the best game feel, giving input on the procedural generation of the game space.
-- Asset: Created Maya assets for two different tree types, landmines, and streetlights. Also created all sound assets.
+- Asset: Created Maya assets for two different tree types, landmines, and streetlights. Also created all sound assets. Created particle systems.
 
 --
 
