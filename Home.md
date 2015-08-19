@@ -51,8 +51,12 @@ POST LINK TO ITCH.IO WEB PAGE BELOW HERE
 - http://harryrabinowitz.itch.io/high-roller
 
 --
-        
-      
+
+- Fast and Flurrious
+- Ryan Cavanaugh, Jun Ma, Will Zhou, and Sarah Doukakos
+- http://fastandflurrious.itch.io/fast-and-flurrious
+       
+
                     
 # WEEK 5B
 
