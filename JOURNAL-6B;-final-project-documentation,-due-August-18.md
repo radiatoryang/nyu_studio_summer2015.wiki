@@ -63,3 +63,11 @@ Alex Romoff
 - Coding: Spider/little human movement script
 - Design: General game concept, tweaked movement script
 - Assets: Humans, spiders, bushes, flowers, hydrants
+
+--
+
+Jun Ma
+- Coding: Camera follow movement
+- Design: Game art concept
+- Assets: Level decoration/traps model&texture, sound effects 
+
