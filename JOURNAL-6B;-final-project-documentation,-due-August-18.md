@@ -71,3 +71,11 @@ Jun Ma
 - Design: Game art concept
 - Assets: Level decoration/traps model&texture, sound effects 
 
+--
+
+Alicia Stott
+
+Coding: All UI related scripts including scoring, timer, end screen etc.
+Design: Came up with the base mechanics
+Assets: House asset and animated running person asset; both were not used in the final game.
+
