@@ -79,3 +79,9 @@ Coding: All UI related scripts including scoring, timer, end screen etc.
 Design: Came up with the base mechanics
 Assets: House asset and animated running person asset; both were not used in the final game.
 
+--
+Will Zhou
+
+Coding: Terrain tilt, terrain push and movement. Coded all code relating to snowballs.
+Design: Came up with and introduced "terrain" player, balanced terrain tilt power and snowball speed/distance. Tuned number and interval for snowball firing as well as tilt and push interval for terrain. Contributed to level length and obstacle placement.
+Assets: Snowman.
